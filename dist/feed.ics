@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:tv-208929@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Blue Planet III
@@ -24,8 +24,43 @@ URL:https://www.themoviedb.org/tv/208929
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movie-1828765@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Still They Run (ESPN Films / 30 for 30)
+DESCRIPTION:Directed by Juanita Ceballos\n\nFrom ESPN Films / 30 for 30\n
+ \nKenyan women dominate the world of distance running\, including winnin
+ g the past seven editions of the New York City Marathon\, but the succes
+ sful athletes are also being targeted at home. A new ESPN E60 documentar
+ y examines the growing and disturbing threat of gender-based violence ag
+ ainst female athletes in Kenya\, as well as the chilling reality these w
+ omen face: the more they win\, the bigger their risk.\n\nhttps://www.the
+ moviedb.org/movie/1828765
+URL:https://www.themoviedb.org/movie/1828765
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1816081@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:The Endless Race (ESPN Films / 30 for 30)
+DESCRIPTION:Directed by Jennifer Karson-Strauss\n\nFrom ESPN Films / 30 f
+ or 30\n\nIn the aftermath of her brother's relapse\, filmmaker Jen Karso
+ n-Strauss sets out to document the lives of recovering addicts and their
+  families as they train for the New York City Marathon. Through setbacks
+ \, courage\, and the bonds of support\, the group's journey reveals the 
+ shared struggles of addiction and recovery. As their stories unfold\, th
+ e film becomes a stark exploration of love\, loss\, and the hard truth t
+ hat recovery is never linear — it’s a fight that never fully ends.\n
+ \nhttps://www.themoviedb.org/movie/1816081
+URL:https://www.themoviedb.org/movie/1816081
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movie-1575273@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Don't Let The Bastards Grind You Down
@@ -45,7 +80,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1767102@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:Jean Gabin - La guerre\, c'est pas du cinéma (ARTE)
@@ -58,7 +93,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ep-36695-8027308@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:Allies in Exile (BBC Storyville)
@@ -77,7 +112,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ep-36695-8027310@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:An Unknown Substance (BBC Storyville)
@@ -94,7 +129,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-339939@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:Bradley Walsh: Out of This World
@@ -111,41 +146,21 @@ URL:https://www.themoviedb.org/tv/339939
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1792337@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261104
-SUMMARY:Of Times There Were Before
-DESCRIPTION:Directed by Eshan Sharma\n\nOf Times There Were Before is a p
- ortrait of Romila Thapar\, one of the world’s most influential histori
- ans and public intellectuals. At ninety-four\, having lived through much
-  of the making of modern India\, she stands at an unusual distance from 
- the past she has spent a lifetime studying. The film began with a simple
-  question: who is the person behind the historian’s name? Shot at her 
- home in New Delhi\, it is an attempt to encounter Thapar beyond the auth
- ority of her work and the public image built around it. What emerges is 
- a portrait of a life still in conversation with its own time.\n\nhttps:/
- /www.themoviedb.org/movie/1792337
-URL:https://www.themoviedb.org/movie/1792337
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:tv-338684@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:Taken: Natalee Holloway (Netflix)
-DESCRIPTION:Directed by Dani Sloane\n\nFrom Netflix\n\nBeth Holloway\, Na
- talee's mother\, tells the full\, definitive story of the case that's ha
- unted her for the past 20 years - from the day of Natalee's disappearanc
- e to the dramatic confession two decades later.\n\nhttps://www.themovied
- b.org/tv/338684
+DESCRIPTION:From Netflix\n\nBeth Holloway\, Natalee's mother\, tells the 
+ full\, definitive story of the case that's haunted her for the past 20 y
+ ears - from the day of Natalee's disappearance to the dramatic confessio
+ n two decades later.\n\nhttps://www.themoviedb.org/tv/338684
 URL:https://www.themoviedb.org/tv/338684
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1816668@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:Ninho: Fame Ain’t Worth It (Netflix)
@@ -159,7 +174,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1651821@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:Body to Heart
@@ -173,7 +188,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1527703@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:The Courage to Stand Up
@@ -185,8 +200,41 @@ URL:https://www.themoviedb.org/movie/1527703
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movie-1804814@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Portraits of Slovak and Czech Britain
+DESCRIPTION:Directed by Simona Vrabcová\n\nTransitioning from a photogra
+ phic exhibition to film\, this documentary captures multi-generational s
+ tories of Slovak and Czech migrants building lives and finding belonging
+  in Britain. It highlights individuals who have impacted modern British 
+ society through personal archives and intimate conversations.\n\nhttps:/
+ /www.themoviedb.org/movie/1804814
+URL:https://www.themoviedb.org/movie/1804814
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1815215@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Children of Palestine
+DESCRIPTION:Directed by Stefano Zito\n\nThe documentary reflects on the s
+ ituation in Palestine from the perspective of a journalist\, an activist
+ \, and a geopolitical analyst. It offers a deeply human perspective that
+  seeks to raise public awareness. In a world where numbers are counted e
+ very day\, the director attempts here to count the names. An important m
+ essage of love for Palestine and for humanity\, reminding us that «we a
+ re all children of Palestine»—meaning that each of us must consider o
+ urselves part of the same human family.\n\nhttps://www.themoviedb.org/mo
+ vie/1815215
+URL:https://www.themoviedb.org/movie/1815215
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movie-1819766@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:A House in One Night
@@ -205,26 +253,8 @@ URL:https://www.themoviedb.org/movie/1819766
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1815215@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-SUMMARY:Children of Palestine
-DESCRIPTION:Directed by Stefano Zito\n\nThe documentary reflects on the s
- ituation in Palestine from the perspective of a journalist\, an activist
- \, and a geopolitical analyst. It offers a deeply human perspective that
-  seeks to raise public awareness. In a world where numbers are counted e
- very day\, the director attempts here to count the names. An important m
- essage of love for Palestine and for humanity\, reminding us that «we a
- re all children of Palestine»—meaning that each of us must consider o
- urselves part of the same human family.\n\nhttps://www.themoviedb.org/mo
- vie/1815215
-URL:https://www.themoviedb.org/movie/1815215
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:movie-1795765@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:Every Grain of Dirt
@@ -240,7 +270,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1786268@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:This is the House: If I Don’t See You\, I Love You
@@ -253,37 +283,22 @@ URL:https://www.themoviedb.org/movie/1786268
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1804814@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-SUMMARY:Portraits of Slovak and Czech Britain
-DESCRIPTION:Directed by Simona Vrabcová\n\nTransitioning from a photogra
- phic exhibition to film\, this documentary captures multi-generational s
- tories of Slovak and Czech migrants building lives and finding belonging
-  in Britain. It highlights individuals who have impacted modern British 
- society through personal archives and intimate conversations.\n\nhttps:/
- /www.themoviedb.org/movie/1804814
-URL:https://www.themoviedb.org/movie/1804814
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:movie-1817773@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:High End: The Watch Theft Ring (Netflix)
-DESCRIPTION:Directed by Cristóbal Valenzuela Berrios\n\nFrom Netflix\n\n
- Investigates Chile's high-profile Caso Relojes ("Watch Case") scandal\, 
- in which a suitcase full of smuggled luxury watches and jewelry unmasked
-  an illicit underground network\, connecting criminal elements to Chile'
- s social elite.\n\nhttps://www.themoviedb.org/movie/1817773
+DESCRIPTION:Directed by Cristóbal Valenzuela\n\nFrom Netflix\n\nInvestig
+ ates Chile's high-profile Caso Relojes ("Watch Case") scandal\, in which
+  a suitcase full of smuggled luxury watches and jewelry unmasked an illi
+ cit underground network\, connecting criminal elements to Chile's social
+  elite.\n\nhttps://www.themoviedb.org/movie/1817773
 URL:https://www.themoviedb.org/movie/1817773
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1820408@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:Dear Henry: Our Fight for Justice
@@ -300,7 +315,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1697761@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:My Friend\, Kev
@@ -311,66 +326,8 @@ URL:https://www.themoviedb.org/movie/1697761
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1801318@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
-SUMMARY:A Town Called Needville
-DESCRIPTION:Directed by Audrey Lane\n\nTold through 35mm photographs and 
- first-person narration\, A TOWN CALLED NEEDVILLE traces the filmmaker's 
- four-month inpatient stay at an all-women’s mental health facility in 
- Needville\, Texas.\n\nhttps://www.themoviedb.org/movie/1801318
-URL:https://www.themoviedb.org/movie/1801318
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1778040@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
-SUMMARY:Beyond
-DESCRIPTION:Directed by Ben Menashe\n\nFollows people living with and bey
- ond cancer as they discover strength\, connection\, and a new sense of p
- ossibility through climbing. Set between indoor walls and wild mountain 
- rock\, it is a powerful story about recovery becoming adventure.\n\nhttp
- s://www.themoviedb.org/movie/1778040
-URL:https://www.themoviedb.org/movie/1778040
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1804764@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
-SUMMARY:Life Sure Is Sweet
-DESCRIPTION:Directed by Drew Coalson\n\nTwo years in the making\, "Life S
- ure Is Sweet" is a independent coming-of-age snowboard documentary produ
- ced by the creative collective TDI (Technically Doing It). Featuring an 
- all-Black and Brown crew of riders travelling and filming across the glo
- be\, the film moves beyond high-level action sports progression to explo
- re deep themes of cultural identity\, community\, lifelong friendship\, 
- and charting your own path in the mountains.\n\nhttps://www.themoviedb.o
- rg/movie/1804764
-URL:https://www.themoviedb.org/movie/1804764
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1817054@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
-SUMMARY:Fault Lines
-DESCRIPTION:For Noah Lane\, the ocean has always been a place of freedom.
-  But when a near-fatal accident at infamous Irish big wave spot Mullaghm
- ore brings him face to face with his own mortality\, the life he has bui
- lt around the water begins to take on a different meaning.\n\nhttps://ww
- w.themoviedb.org/movie/1817054
-URL:https://www.themoviedb.org/movie/1817054
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:movie-1803407@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:Journey to the End of the Ego
@@ -386,8 +343,52 @@ URL:https://www.themoviedb.org/movie/1803407
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movie-1801318@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:A Town Called Needville
+DESCRIPTION:Directed by Audrey Lane\n\nTold through 35mm photographs and 
+ first-person narration\, A TOWN CALLED NEEDVILLE traces the filmmaker's 
+ four-month inpatient stay at an all-women’s mental health facility in 
+ Needville\, Texas.\n\nhttps://www.themoviedb.org/movie/1801318
+URL:https://www.themoviedb.org/movie/1801318
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1804764@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:Life Sure Is Sweet
+DESCRIPTION:Directed by Drew Coalson\n\nTwo years in the making\, "Life S
+ ure Is Sweet" is a independent coming-of-age snowboard documentary produ
+ ced by the creative collective TDI (Technically Doing It). Featuring an 
+ all-Black and Brown crew of riders travelling and filming across the glo
+ be\, the film moves beyond high-level action sports progression to explo
+ re deep themes of cultural identity\, community\, lifelong friendship\, 
+ and charting your own path in the mountains.\n\nhttps://www.themoviedb.o
+ rg/movie/1804764
+URL:https://www.themoviedb.org/movie/1804764
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1778040@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:Beyond
+DESCRIPTION:Directed by Ben Menashe\n\nFollows people living with and bey
+ ond cancer as they discover strength\, connection\, and a new sense of p
+ ossibility through climbing. Set between indoor walls and wild mountain 
+ rock\, it is a powerful story about recovery becoming adventure.\n\nhttp
+ s://www.themoviedb.org/movie/1778040
+URL:https://www.themoviedb.org/movie/1778040
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movie-1814904@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:Senu
@@ -401,7 +402,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1750366@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:The Emerald Underground
@@ -414,8 +415,22 @@ URL:https://www.themoviedb.org/movie/1750366
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movie-1817054@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:Fault Lines
+DESCRIPTION:For Noah Lane\, the ocean has always been a place of freedom.
+  But when a near-fatal accident at infamous Irish big wave spot Mullaghm
+ ore brings him face to face with his own mortality\, the life he has bui
+ lt around the water begins to take on a different meaning.\n\nhttps://ww
+ w.themoviedb.org/movie/1817054
+URL:https://www.themoviedb.org/movie/1817054
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movie-1794569@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:Unprotected: Murder in Galicia (Netflix)
@@ -430,8 +445,22 @@ URL:https://www.themoviedb.org/movie/1794569
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tv-306179@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:Awkwafina: The Unlikely Cook (Apple Original Films)
+DESCRIPTION:From Apple Original Films\n\nHollywood actor and comedian Nor
+ a Lum (a.k.a. Awkwafina) is the descendant of restaurant royalty...but s
+ he can't cook. Join the star on an inspiring culinary road trip as she l
+ earns the craft and attempts to revive her family's beloved Chinese eate
+ ry.\n\nhttps://www.themoviedb.org/tv/306179
+URL:https://www.themoviedb.org/tv/306179
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movie-1666787@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:Avedon (Netflix)
@@ -449,22 +478,8 @@ URL:https://www.themoviedb.org/movie/1666787
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-306179@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261106
-DTEND;VALUE=DATE:20261107
-SUMMARY:Awkwafina: The Unlikely Cook (Apple Original Films)
-DESCRIPTION:From Apple Original Films\n\nHollywood actor and comedian Nor
- a Lum (a.k.a. Awkwafina) is the descendant of restaurant royalty...but s
- he can't cook. Join the star on an inspiring culinary road trip as she l
- earns the craft and attempts to revive her family's beloved Chinese eate
- ry.\n\nhttps://www.themoviedb.org/tv/306179
-URL:https://www.themoviedb.org/tv/306179
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:movie-1754364@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:Making Marie Antoinette (MUBI)
@@ -478,8 +493,22 @@ URL:https://www.themoviedb.org/movie/1754364
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movie-1652192@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:Finding Faith
+DESCRIPTION:Directed by Mary McCartney\n\nA short film contextualising th
+ e cultural significance of George Michael's Faith album via unheard inte
+ rview voice-over\, unseen images by Herb Ritts\, and behind-the-scenes f
+ ootage of the Faith music video.\n\nhttps://www.themoviedb.org/movie/165
+ 2192
+URL:https://www.themoviedb.org/movie/1652192
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movie-1820005@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:Klaus Nomi - Chanteur du troisième type (ARTE)
@@ -502,22 +531,8 @@ URL:https://www.themoviedb.org/movie/1820005
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1652192@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261106
-DTEND;VALUE=DATE:20261107
-SUMMARY:Finding Faith
-DESCRIPTION:Directed by Mary McCartney\n\nA short film contextualising th
- e cultural significance of George Michael's Faith album via unheard inte
- rview voice-over\, unseen images by Herb Ritts\, and behind-the-scenes f
- ootage of the Faith music video.\n\nhttps://www.themoviedb.org/movie/165
- 2192
-URL:https://www.themoviedb.org/movie/1652192
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:movie-1754517@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:Haus Tumbuna
@@ -535,7 +550,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-340370@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Stacey Dooley's Australia: Off the Beaten Track
@@ -548,7 +563,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1817165@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:Do You See What I See? Cinéma Fantastique Then and Now
@@ -559,8 +574,22 @@ URL:https://www.themoviedb.org/movie/1817165
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movie-1830880@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Mallory Reimagined
+DESCRIPTION:Directed by Jimmy Hyland\n\nThe Turner Twins climb Mera Peak 
+ (6\,476m/ 21\,217ft) to understand how mountaineering clothing and gear 
+ worn by George Mallory and Sandy Irvine on their 1924 Everest expedition
+  has evolved over the past 100 years.\n\nhttps://www.themoviedb.org/movi
+ e/1830880
+URL:https://www.themoviedb.org/movie/1830880
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ep-36695-8027311@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:Manhood (BBC Storyville)
@@ -583,7 +612,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-340053@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:Get Huge: Looksmaxxing to Death
@@ -595,7 +624,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-340067@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:History's Mystery Files
@@ -611,7 +640,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1664682@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:The Unthinkable Daughter (Netflix)
@@ -623,8 +652,21 @@ URL:https://www.themoviedb.org/movie/1664682
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movie-1828753@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:Generation Loneliness (ARTE)
+DESCRIPTION:Directed by Dorothe Dörholt\n\nFrom ARTE\n\nThey are the mos
+ t connected and yet the loneliest generation: Generation Z is torn betwe
+ en fear\, anger and the search for genuine connection.\n\nhttps://www.th
+ emoviedb.org/movie/1828753
+URL:https://www.themoviedb.org/movie/1828753
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:tv-341464@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:At War with Next Door
@@ -639,7 +681,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1808411@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:Magic in the Mundane
@@ -651,7 +693,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1826944@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:Lucio's Tour de France
@@ -667,7 +709,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tv-340784@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:The Jigsaw Puzzle Murder
@@ -682,7 +724,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1823512@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:Cobra Mist: CIA\, Seals & Orford
@@ -701,20 +743,33 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1823907@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
-SUMMARY:Russell Brand: Open Secret
-DESCRIPTION:Directed by Olivia Issacs\n\nFrom comedy stardom to a crimina
- l trial\, inside voices and archive footage charts British comedian Russ
- ell Brand's meteoric rise and steep fall following allegations of sexual
-  offences.\n\nhttps://www.themoviedb.org/movie/1823907
+SUMMARY:Russell Brand: Open Secret (Netflix)
+DESCRIPTION:Directed by Olivia Issacs\n\nFrom Netflix\n\nFrom comedy star
+ dom to a criminal trial\, inside voices and archive footage charts Briti
+ sh comedian Russell Brand's meteoric rise and steep fall following alleg
+ ations of sexual offences.\n\nhttps://www.themoviedb.org/movie/1823907
 URL:https://www.themoviedb.org/movie/1823907
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tv-341950@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:Clangold
+DESCRIPTION:A 100-kilogram gold coin called the Big Maple Leaf is stolen 
+ from Berlin's Bode Museum\, leading investigators into the city's clan g
+ ang milieu in a cat-and-mouse pursuit of the perpetrators.\n\nhttps://ww
+ w.themoviedb.org/tv/341950
+URL:https://www.themoviedb.org/tv/341950
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movie-1309373@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:Whispers in the Woods
@@ -731,49 +786,8 @@ URL:https://www.themoviedb.org/movie/1309373
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tv-341950@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261114
-SUMMARY:Clangold
-DESCRIPTION:A 100-kilogram gold coin called the Big Maple Leaf is stolen 
- from Berlin's Bode Museum\, leading investigators into the city's clan g
- ang milieu in a cat-and-mouse pursuit of the perpetrators.\n\nhttps://ww
- w.themoviedb.org/tv/341950
-URL:https://www.themoviedb.org/tv/341950
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1595210@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261114
-SUMMARY:Nuisance Bear
-DESCRIPTION:Directed by Gabriela Osio Vanden\n\nA polar bear is forced to
-  navigate a human world of tourists\, wildlife officers\, and hunters as
-  its ancient migration collides with modern life. When a sacred predator
-  is branded a nuisance\, it becomes unclear who truly belongs in this sh
- ared landscape.\n\nhttps://www.themoviedb.org/movie/1595210
-URL:https://www.themoviedb.org/movie/1595210
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tv-341027@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261114
-SUMMARY:Maniacs of the Truth
-DESCRIPTION:This two-part documentary series explores Hungary’s most no
- torious and high-profile criminal cases following the fall of communism 
- through the regular dinner gatherings of a unique group of friends - inc
- luding retired detective Ernő Tóth and his former colleagues.\n\nhttps
- ://www.themoviedb.org/tv/341027
-URL:https://www.themoviedb.org/tv/341027
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:movie-951018@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:A Fox Under a Pink Moon
@@ -786,8 +800,36 @@ URL:https://www.themoviedb.org/movie/951018
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tv-341027@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:Maniacs of the Truth
+DESCRIPTION:This two-part documentary series explores Hungary’s most no
+ torious and high-profile criminal cases following the fall of communism 
+ through the regular dinner gatherings of a unique group of friends - inc
+ luding retired detective Ernő Tóth and his former colleagues.\n\nhttps
+ ://www.themoviedb.org/tv/341027
+URL:https://www.themoviedb.org/tv/341027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1595210@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:Nuisance Bear
+DESCRIPTION:Directed by Gabriela Osio Vanden\n\nA polar bear is forced to
+  navigate a human world of tourists\, wildlife officers\, and hunters as
+  its ancient migration collides with modern life. When a sacred predator
+  is branded a nuisance\, it becomes unclear who truly belongs in this sh
+ ared landscape.\n\nhttps://www.themoviedb.org/movie/1595210
+URL:https://www.themoviedb.org/movie/1595210
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movie-1771402@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:1 in 2
@@ -802,7 +844,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1637730@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:Whiddy (ARTE)
@@ -817,7 +859,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1822271@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:POG1: The Making of a Legend
@@ -833,7 +875,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1819807@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:Answering The Call
@@ -852,21 +894,8 @@ URL:https://www.themoviedb.org/movie/1819807
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1821546@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261114
-SUMMARY:Flhorrida 2: Even Flhorrider
-DESCRIPTION:Directed by Phil Rankin\n\nIn 2017\, a horrid holiday happene
- d... Now\, in 2025\, a holiday happened horridly... again! SmellBad Film
- s present\, a rubbish sequel no one in the universe asked for. But this 
- time\, it will be... EPIC!\n\nhttps://www.themoviedb.org/movie/1821546
-URL:https://www.themoviedb.org/movie/1821546
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:movie-1825913@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Life Where Land Ends - Tom Crowe
@@ -880,8 +909,20 @@ URL:https://www.themoviedb.org/movie/1825913
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movie-1733336@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:Edward Said: Between Worlds
+DESCRIPTION:Directed by Maiken Baird\n\nAn all archival documentary that 
+ chronicles the personal journey and ideas of Palestinian-American intell
+ ectual\, Edward Said.\n\nhttps://www.themoviedb.org/movie/1733336
+URL:https://www.themoviedb.org/movie/1733336
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movie-1796550@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:Women and War (ARTE)
@@ -895,7 +936,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1748010@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
 SUMMARY:The Neighbourhood is Changing
@@ -906,8 +947,34 @@ URL:https://www.themoviedb.org/movie/1748010
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movie-1827449@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:Young\, British and Tradwife
+DESCRIPTION:Directed by Poppy Jay\n\nFilm-maker Poppy Jay meets British w
+ omen who embrace the tradwife lifestyle to ask why they are rejecting fe
+ minism\, pinning on the apron and obeying their husbands\n\nhttps://www.
+ themoviedb.org/movie/1827449
+URL:https://www.themoviedb.org/movie/1827449
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1838517@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:My Father's Enemy
+DESCRIPTION:Directed by Ahseem Yousuf\n\n81 years after the end of the Se
+ cond World War\, Aksar Ali comes face to face with the man who once foug
+ ht against his father in the jungles of Burma.\n\nhttps://www.themoviedb
+ .org/movie/1838517
+URL:https://www.themoviedb.org/movie/1838517
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ep-36695-8071075@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 SUMMARY:The Last Spy (BBC Storyville)
@@ -920,7 +987,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1596270@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 SUMMARY:When a Witness Recants (HBO Documentary Films)
@@ -935,8 +1002,27 @@ URL:https://www.themoviedb.org/movie/1596270
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movie-1822061@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:KI - Die letzte Erfindung der Menschheit? (ARTE)
+DESCRIPTION:Directed by Philipp Grüll\n\nFrom ARTE\n\nArtificial intelli
+ gence is advancing at an unprecedented pace\, raising alarming questions
+  about the future of humanity. Featuring leading AI pioneers Geoffrey Hi
+ nton\, Yoshua Bengio and Yann LeCun\, this documentary explores the hist
+ ory of AI\, its increasingly unpredictable capabilities and the growing 
+ risks of losing control over intelligent machines. Through insider accou
+ nts\, scientific research and personal stories\, it investigates the pos
+ sibility of an AI takeover and asks whether humanity can still keep its 
+ most powerful creation under control.\n\nhttps://www.themoviedb.org/movi
+ e/1822061
+URL:https://www.themoviedb.org/movie/1822061
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movie-1453149@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 SUMMARY:The Last Spy (Dogwoof)
@@ -949,19 +1035,69 @@ URL:https://www.themoviedb.org/movie/1453149
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1822061@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
-SUMMARY:KI - Die letzte Erfindung der Menschheit? (ARTE)
-DESCRIPTION:Directed by Philipp Grüll\n\nFrom ARTE\n\nhttps://www.themov
- iedb.org/movie/1822061
-URL:https://www.themoviedb.org/movie/1822061
+UID:tv-338547@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Friz i Wersow. W drodze
+DESCRIPTION:The production will follow Friz and Wersow as they embark on 
+ a new chapter in their lives—as parents of two children\, business par
+ tners\, and a couple ready to confront previously untold aspects of thei
+ r own story. The six-part documentary series will premiere exclusively o
+ n Prime Video later this year.\n\nhttps://www.themoviedb.org/tv/338547
+URL:https://www.themoviedb.org/tv/338547
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1831194@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:BODEGA London Tour Diary
+DESCRIPTION:Directed by Camayne Andrews\n\nA day on the road with Brookly
+ n-based art rock band BODEGA\, signed to Chrysalis Records\, as they bri
+ ng their tour to London in support of their new album 'All Inside Aquari
+ um'.  The short documentary follows the band throughout the day\, captur
+ ing the behind-the-scenes preparations of soundcheck\, an in-store signi
+ ng and meet-and-greet at Sister Ray\, before rocking out in their live p
+ erformance at the iconic 100 Club.\n\nhttps://www.themoviedb.org/movie/1
+ 831194
+URL:https://www.themoviedb.org/movie/1831194
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1828830@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Virginia Woolf : Un lieu à soi\, une voix pour toutes (ARTE)
+DESCRIPTION:Directed by Lise Baron\n\nFrom ARTE\n\nhttps://www.themoviedb
+ .org/movie/1828830
+URL:https://www.themoviedb.org/movie/1828830
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1674893@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:People's Emergency Briefing
+DESCRIPTION:Directed by Marcus Jones\n\nA film looking at what the climat
+ e and nature crises mean for food\, health\, economic stability\, and ev
+ eryday life in the UK. The National Emergency Briefing is a non-party-po
+ litical public information initiative working to ensure the UK is clearl
+ y and honestly briefed on the scale and implications of the climate and 
+ nature crises. Presented by by Chris Packham\, the film brings together 
+ leading experts from science\, health\, economics\, security and public 
+ life\, to create a shared national understanding of the risks we face\, 
+ and the level of response required.\n\nhttps://www.themoviedb.org/movie/
+ 1674893
+URL:https://www.themoviedb.org/movie/1674893
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1500112@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:Women & the Wind
@@ -977,7 +1113,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1510284@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:Trade Secret
@@ -994,28 +1130,8 @@ URL:https://www.themoviedb.org/movie/1510284
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1614912@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-SUMMARY:Robson
-DESCRIPTION:Directed by Philip Forsey\n\nTwo of the world’s most accomp
- lished ski mountaineers\, Christina Lustenberger and Guillaume Pierrel\,
-  have carved their names into history with bold first descents across th
- e globe. Now\, turning their sights on Mount Robson\, the highest and mo
- st formidable peak in the Canadian Rockies\, they retrace the steps of p
- ioneering alpinists who came before them\, pushing the line between past
-  and present. Battling towering walls of ice\, snow and rock\, unpredict
- able weather\, and the weight of a dream that has challenged generations
- \, their journey becomes as much about resilience and legacy as it is ab
- out the pursuit of a descent few have ever dared to imagine.\n\nhttps://
- www.themoviedb.org/movie/1614912
-URL:https://www.themoviedb.org/movie/1614912
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:movie-1442281@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:Observer
@@ -1031,8 +1147,64 @@ URL:https://www.themoviedb.org/movie/1442281
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movie-1798966@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Rat Story
+DESCRIPTION:Directed by John Kelly\n\nI woke up at 5am with a giant rat l
+ ying on my chest.\n\nhttps://www.themoviedb.org/movie/1798966
+URL:https://www.themoviedb.org/movie/1798966
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1638280@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Derek vs Derek
+DESCRIPTION:Directed by James Dawson\n\nThe idyllic English countryside. 
+ An intensive dairy farmer called Derek. One day his neighbour\, also cal
+ led Derek\, forsakes farming tradition and starts to turn his land over 
+ to wild nature. How does the community react when one of it’s own turn
+ s his back on their way of life?\n\nhttps://www.themoviedb.org/movie/163
+ 8280
+URL:https://www.themoviedb.org/movie/1638280
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1815426@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Too Old Not To
+DESCRIPTION:Directed by Clementine Bourke\n\n“Feel the fear and do it a
+ nyway” is the motto that 55-year-old Heli Murray teaches\, and practic
+ es\, as a birth doula and endurance athlete. Parallel to navigating moth
+ erhood\, divorce\, menopause and grandmotherhood\, the ocean has been He
+ li’s sanctuary and outlet for expanding her own edges.\n\nhttps://www.
+ themoviedb.org/movie/1815426
+URL:https://www.themoviedb.org/movie/1815426
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1736990@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:SUSTRAIAK\, Lost Roots
+DESCRIPTION:Directed by Luis Arrieta Etxeberria\n\nThis is the story of H
+ iba\, Bachir and Manan. Three young people who migrated from their count
+ ries as children and arrived in Navarre without any adult with them and 
+ alone. Here they have discovered climbing and the mountains\, but their 
+ paths will gradually begin to diverge.\n\nhttps://www.themoviedb.org/mov
+ ie/1736990
+URL:https://www.themoviedb.org/movie/1736990
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movie-1814498@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:The Search for Milliseconds
@@ -1049,35 +1221,8 @@ URL:https://www.themoviedb.org/movie/1814498
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1798966@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-SUMMARY:Rat Story
-DESCRIPTION:Directed by John Kelly\n\nI woke up at 5am with a giant rat l
- ying on my chest.\n\nhttps://www.themoviedb.org/movie/1798966
-URL:https://www.themoviedb.org/movie/1798966
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1812462@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-SUMMARY:My Ride or Die
-DESCRIPTION:Directed by Charlotte Percle\n\nMorgan McGlashon (professiona
- l mountain guide) and Caite Zeliff (professional skier) picked obscure p
- aths. Those paths collided and became intertwined. When their careers to
- ok off they found themselves spending less time in the mountains togethe
- r but they always dreamed of one day coming back together on a proper ad
- venture. On a 10-day expedition in Alaska\, the two reconnect.\n\nhttps:
- //www.themoviedb.org/movie/1812462
-URL:https://www.themoviedb.org/movie/1812462
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:movie-1622868@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:My Grandmother’s Sketchbook: Under Mont Blanc
@@ -1093,56 +1238,8 @@ URL:https://www.themoviedb.org/movie/1622868
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1812576@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-SUMMARY:Nininbaori
-DESCRIPTION:Directed by Mathieu Achermann\n\nFollows three para-climbers 
- through fragments of their daily lives\, where ordinary domestic gesture
- s intertwine with the quiet precision of athletic practice. Moving seaml
- essly from one to the next\, the film refuses hierarchy\, unfolding inst
- ead like the pages of a single book written by multiple hands.\n\nhttps:
- //www.themoviedb.org/movie/1812576
-URL:https://www.themoviedb.org/movie/1812576
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1807161@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-SUMMARY:Back By Tea Time
-DESCRIPTION:Directed by Tom Hill\n\nIn a world where it feels like we hav
- e everything we could ever want at our fingertips – Amazon\, Spotify\,
-  next-day delivery\, door-to-door\, Uber\, Netflix\, Deliveroo\, quicker
-  than ever before\, pure convenience and luxury without a second thought
-  – in that world\, perhaps there is something to be said for choosing 
- the long way round. When Alice Lemkes realises she's out of milk\, it is
-  an excuse for an adventure in ‘Scotland's Last Great Wilderness.’\n
- \nhttps://www.themoviedb.org/movie/1807161
-URL:https://www.themoviedb.org/movie/1807161
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1715868@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-SUMMARY:Good Luck\, Kid
-DESCRIPTION:Directed by Renan Öztürk\n\nGrit\, gear\, growth – this f
- ilm is a portrait of Taylor Shaffer’s coming-of-age as a photographer 
- and filmmaker\, following his creative trajectory as he shepherds Alex H
- onnold and Tommy Caldwell through a 2\,500-mile expedition to attempt a 
- single-day traverse of the Devil’s Thumb massif and finds his artistic
-  voice amid risk\, friendship\, and a changing Alaskan landscape.\n\nhtt
- ps://www.themoviedb.org/movie/1715868
-URL:https://www.themoviedb.org/movie/1715868
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:movie-1806288@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:À bord du vide
@@ -1155,72 +1252,8 @@ URL:https://www.themoviedb.org/movie/1806288
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1815426@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-SUMMARY:Too Old Not To
-DESCRIPTION:Directed by Clementine Bourke\n\n“Feel the fear and do it a
- nyway” is the motto that 55-year-old Heli Murray teaches\, and practic
- es\, as a birth doula and endurance athlete. Parallel to navigating moth
- erhood\, divorce\, menopause and grandmotherhood\, the ocean has been He
- li’s sanctuary and outlet for expanding her own edges.\n\nhttps://www.
- themoviedb.org/movie/1815426
-URL:https://www.themoviedb.org/movie/1815426
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1793188@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-SUMMARY:The TransAtlantic Way
-DESCRIPTION:Directed by Fergus Coyle\n\nAt dawn\, riders set off from Cor
- k City on a self-supported journey of up to 2\,400km\, bound for the fin
- ish line across Derry’s Peace Bridge\, battling fierce winds\, rugged 
- terrain\, and shifting light. Narrated by veteran long-distance cyclist 
- and event organiser Adrian O’Sullivan\, the film immerses viewers in I
- reland’s dark and mystical landscape\, capturing the endurance\, solit
- ude\, and raw beauty of the western coast.\n\nhttps://www.themoviedb.org
- /movie/1793188
-URL:https://www.themoviedb.org/movie/1793188
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1811846@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-SUMMARY:Kidical Mass
-DESCRIPTION:Directed by Isaac Seigel-Boettner\n\nAfter years of exploring
-  their world by bicycle\, the Moss family knew that they wanted to raise
-  their kids on two wheels. But after a frightening accident on the way t
- o school\, they had to take a step back from their pedal-powered ambitio
- ns. Then they found Kidical Mass. This is the story of how one family is
-  helping to reclaim their streets\, one giant kid bike party at a time.\
- n\nhttps://www.themoviedb.org/movie/1811846
-URL:https://www.themoviedb.org/movie/1811846
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1803128@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-SUMMARY:Still Rider
-DESCRIPTION:Directed by Daniel Stark\n\nAfter a mountain bike crash resul
- ted in a life altering injury\, Chantelle Grafton and her husband Warren
-  have gone to great lengths to get Chantelle back out on the trails. Sti
- ll Rider explores this journey\, highlighting the unanticipated complexi
- ties that come with a major spinal cord injury and more importantly the 
- benefits of prioritising adaptive design for those with and without acce
- ssibility issues.\n\nhttps://www.themoviedb.org/movie/1803128
-URL:https://www.themoviedb.org/movie/1803128
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:movie-1810954@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:It Takes Two To Tandem
@@ -1234,37 +1267,8 @@ URL:https://www.themoviedb.org/movie/1810954
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1812068@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-SUMMARY:More than Everest: The Life of T.H. Somervell
-DESCRIPTION:Directed by Simon Pierse\n\nT. Howard Somervell (1890-1975) i
- s best known for his role in the 1922 and 1924 expeditions to climb Ever
- est. This film explores the lesser known aspects of Somervell's remarkab
- le life as a missionary surgeon\, artist and composer of music.\n\nhttps
- ://www.themoviedb.org/movie/1812068
-URL:https://www.themoviedb.org/movie/1812068
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1736990@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-SUMMARY:SUSTRAIAK\, Lost Roots
-DESCRIPTION:Directed by Luis Arrieta Etxeberria\n\nThis is the story of H
- iba\, Bachir and Manan. Three young people who migrated from their count
- ries as children and arrived in Navarre without any adult with them and 
- alone. Here they have discovered climbing and the mountains\, but their 
- paths will gradually begin to diverge.\n\nhttps://www.themoviedb.org/mov
- ie/1736990
-URL:https://www.themoviedb.org/movie/1736990
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:movie-1810492@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:The Himalayas in My Heart
@@ -1280,8 +1284,135 @@ URL:https://www.themoviedb.org/movie/1810492
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movie-1793188@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:The TransAtlantic Way
+DESCRIPTION:Directed by Fergus Coyle\n\nAt dawn\, riders set off from Cor
+ k City on a self-supported journey of up to 2\,400km\, bound for the fin
+ ish line across Derry’s Peace Bridge\, battling fierce winds\, rugged 
+ terrain\, and shifting light. Narrated by veteran long-distance cyclist 
+ and event organiser Adrian O’Sullivan\, the film immerses viewers in I
+ reland’s dark and mystical landscape\, capturing the endurance\, solit
+ ude\, and raw beauty of the western coast.\n\nhttps://www.themoviedb.org
+ /movie/1793188
+URL:https://www.themoviedb.org/movie/1793188
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1812462@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:My Ride or Die
+DESCRIPTION:Directed by Charlotte Percle\n\nMorgan McGlashon (professiona
+ l mountain guide) and Caite Zeliff (professional skier) picked obscure p
+ aths. Those paths collided and became intertwined. When their careers to
+ ok off they found themselves spending less time in the mountains togethe
+ r but they always dreamed of one day coming back together on a proper ad
+ venture. On a 10-day expedition in Alaska\, the two reconnect.\n\nhttps:
+ //www.themoviedb.org/movie/1812462
+URL:https://www.themoviedb.org/movie/1812462
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1715868@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Good Luck\, Kid
+DESCRIPTION:Directed by Renan Öztürk\n\nGrit\, gear\, growth – this f
+ ilm is a portrait of Taylor Shaffer’s coming-of-age as a photographer 
+ and filmmaker\, following his creative trajectory as he shepherds Alex H
+ onnold and Tommy Caldwell through a 2\,500-mile expedition to attempt a 
+ single-day traverse of the Devil’s Thumb massif and finds his artistic
+  voice amid risk\, friendship\, and a changing Alaskan landscape.\n\nhtt
+ ps://www.themoviedb.org/movie/1715868
+URL:https://www.themoviedb.org/movie/1715868
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1812576@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Nininbaori
+DESCRIPTION:Directed by Mathieu Achermann\n\nFollows three para-climbers 
+ through fragments of their daily lives\, where ordinary domestic gesture
+ s intertwine with the quiet precision of athletic practice. Moving seaml
+ essly from one to the next\, the film refuses hierarchy\, unfolding inst
+ ead like the pages of a single book written by multiple hands.\n\nhttps:
+ //www.themoviedb.org/movie/1812576
+URL:https://www.themoviedb.org/movie/1812576
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1807161@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Back By Tea Time
+DESCRIPTION:Directed by Tom Hill\n\nIn a world where it feels like we hav
+ e everything we could ever want at our fingertips – Amazon\, Spotify\,
+  next-day delivery\, door-to-door\, Uber\, Netflix\, Deliveroo\, quicker
+  than ever before\, pure convenience and luxury without a second thought
+  – in that world\, perhaps there is something to be said for choosing 
+ the long way round. When Alice Lemkes realises she's out of milk\, it is
+  an excuse for an adventure in ‘Scotland's Last Great Wilderness.’\n
+ \nhttps://www.themoviedb.org/movie/1807161
+URL:https://www.themoviedb.org/movie/1807161
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1812068@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:More than Everest: The Life of T.H. Somervell
+DESCRIPTION:Directed by Simon Pierse\n\nT. Howard Somervell (1890-1975) i
+ s best known for his role in the 1922 and 1924 expeditions to climb Ever
+ est. This film explores the lesser known aspects of Somervell's remarkab
+ le life as a missionary surgeon\, artist and composer of music.\n\nhttps
+ ://www.themoviedb.org/movie/1812068
+URL:https://www.themoviedb.org/movie/1812068
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1803128@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Still Rider
+DESCRIPTION:Directed by Daniel Stark\n\nAfter a mountain bike crash resul
+ ted in a life altering injury\, Chantelle Grafton and her husband Warren
+  have gone to great lengths to get Chantelle back out on the trails. Sti
+ ll Rider explores this journey\, highlighting the unanticipated complexi
+ ties that come with a major spinal cord injury and more importantly the 
+ benefits of prioritising adaptive design for those with and without acce
+ ssibility issues.\n\nhttps://www.themoviedb.org/movie/1803128
+URL:https://www.themoviedb.org/movie/1803128
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1811846@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Kidical Mass
+DESCRIPTION:Directed by Isaac Seigel-Boettner\n\nAfter years of exploring
+  their world by bicycle\, the Moss family knew that they wanted to raise
+  their kids on two wheels. But after a frightening accident on the way t
+ o school\, they had to take a step back from their pedal-powered ambitio
+ ns. Then they found Kidical Mass. This is the story of how one family is
+  helping to reclaim their streets\, one giant kid bike party at a time.\
+ n\nhttps://www.themoviedb.org/movie/1811846
+URL:https://www.themoviedb.org/movie/1811846
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movie-1765072@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:You Can See Everything
@@ -1294,8 +1425,51 @@ URL:https://www.themoviedb.org/movie/1765072
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movie-1791730@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Primetime Preacher$ (Netflix)
+DESCRIPTION:Directed by Joe Berlinger\n\nFrom Netflix\n\nChronicles the 1
+ 980s golden age of Christian broadcasting\, detailing how three of Ameri
+ ca's most prominent televangelists shifted evangelical Christianity into
+  a massive political force.\n\nhttps://www.themoviedb.org/movie/1791730
+URL:https://www.themoviedb.org/movie/1791730
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-314131@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:MELANIA the Series
+DESCRIPTION:Directed by Brett Ratner\n\nExperience Melania Trump's transi
+ tion to First Lady as she navigates the White House and puts her mission
+  into action.\n\nhttps://www.themoviedb.org/tv/314131
+URL:https://www.themoviedb.org/tv/314131
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1603262@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Everest: The Other Side (National Geographic Documentary Films)
+DESCRIPTION:Directed by Jimmy Chin\n\nFrom National Geographic Documentar
+ y Films\n\nAn intimate portrait of two people bound by love\, ambition\,
+  and the pursuit of the impossible. Elite ski mountaineers Jim Morrison 
+ and Hilaree Nelson fell deeply in love while reaching the pinnacle of th
+ eir sport. Their drive sharpened into a shared dream: to climb and ski t
+ he direct North Face of Mount Everest—the most difficult and dangerous
+  climb on the mountain and the most coveted ski line on Earth—somethin
+ g only a handful have ever achieved\, and no one has successfully skied 
+ down.\n\nhttps://www.themoviedb.org/movie/1603262
+URL:https://www.themoviedb.org/movie/1603262
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movie-1596332@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:American Doctor
@@ -1309,22 +1483,43 @@ URL:https://www.themoviedb.org/movie/1596332
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1596278@doc-radar
-DTSTAMP:20261116T142951Z
+UID:movie-1686178@doc-radar
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
-SUMMARY:Time and Water (National Geographic Documentary Films)
-DESCRIPTION:Directed by Sara Dosa\n\nFrom National Geographic Documentary
-  Films\n\nFacing the death of his country’s glaciers and the loss of h
- is beloved grandparents\, Icelandic writer Andri Snær Magnason turns hi
- s archives into a time capsule to hold what is slipping away — family\
- , memory\, time\, and water.\n\nhttps://www.themoviedb.org/movie/1596278
-URL:https://www.themoviedb.org/movie/1596278
+SUMMARY:Savage Mountain
+DESCRIPTION:Directed by Even Sigstad\n\nKristin Harila stunned the climbi
+ ng community in 2023 when she set out to become the fastest person to su
+ mmit the world’s 14 highest peaks.  Alongside her climbing partner\, T
+ enjen Lama Sherpa\, she achieved what many believed impossible\, summiti
+ ng all 14 in just 92 days and halving the record held by Nims Purja. But
+ \, what should have been her greatest triumph became a reckoning. During
+  the final ascent\, Harila was accused of stepping over a dying porter\,
+  triggering a global backlash and fierce debate about ambition\, ethics 
+ and who controls the narrative. Drawing on never‑before‑seen footage
+  from K2\, Savage Mountain unpacks the story behind the controversy.\n\n
+ https://www.themoviedb.org/movie/1686178
+URL:https://www.themoviedb.org/movie/1686178
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1666712@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:The Match
+DESCRIPTION:Directed by Juan Cabral\n\nFilm reconstructs the historic mat
+ ch Argentina vs England at the 1986 FIFA World Cup quarter-finals\, famo
+ usly remembered for the the hand of God goal by Maradona. Also exploring
+  the sporting\, political\, and cultural dimensions of the encounter\, i
+ n the background of the recent deadly Malvinas War between the two count
+ ries.\n\nhttps://www.themoviedb.org/movie/1666712
+URL:https://www.themoviedb.org/movie/1666712
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1596276@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:To Hold a Mountain
@@ -1337,8 +1532,22 @@ URL:https://www.themoviedb.org/movie/1596276
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movie-1596278@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Time and Water (National Geographic Documentary Films)
+DESCRIPTION:Directed by Sara Dosa\n\nFrom National Geographic Documentary
+  Films\n\nFacing the death of his country’s glaciers and the loss of h
+ is beloved grandparents\, Icelandic writer Andri Snær Magnason turns hi
+ s archives into a time capsule to hold what is slipping away — family\
+ , memory\, time\, and water.\n\nhttps://www.themoviedb.org/movie/1596278
+URL:https://www.themoviedb.org/movie/1596278
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movie-1666146@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Tin Castle
@@ -1354,8 +1563,54 @@ URL:https://www.themoviedb.org/movie/1666146
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movie-1465717@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Underland
+DESCRIPTION:Directed by Rob Petit\n\nAdapted from Robert Macfarlane's bes
+ tselling book\, this mesmerising documentary journeys into worlds seldom
+  seen by human eyes.\n\nhttps://www.themoviedb.org/movie/1465717
+URL:https://www.themoviedb.org/movie/1465717
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1831786@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Sufferfest
+DESCRIPTION:Directed by Phil Hessler\n\nFollows four athletes as they tra
+ in for the world’s most revered 100 mile race: The Ultra Trail Mont Bl
+ anc. Spanning 171km\, over 33\,000 feet of elevation gain and three coun
+ tries\, the race is nothing short of mythic. And with everything on the 
+ line\, these elite runners come face to face with the pressure\, the ris
+ k and the grit it takes to earn a spot on the podium.\n\nhttps://www.the
+ moviedb.org/movie/1831786
+URL:https://www.themoviedb.org/movie/1831786
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1778412@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Inside the Mountain
+DESCRIPTION:Directed by Jack Homan\n\nIn 1988\, Paul Eastwood and his cli
+ mbing partner became the first men to free-climb Britain's deepest open 
+ cave shaft\, rising from within the UK's largest underground chamber and
+  traversing around its highest unbroken waterfall\, three times the heig
+ ht of Niagara falls. The iconic route will have gone unrepeated for almo
+ st 40 years. Decades later a new team of climbers\, Olympian Molly Thomp
+ son-Smith and legend Steve McClure\, will tackle the climb once again\,
+  hoping to join the few who have ever free-climbed the route.\n\nhttps:/
+ /www.themoviedb.org/movie/1778412
+URL:https://www.themoviedb.org/movie/1778412
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movie-1809835@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:The Hillbilly Scientist
@@ -1373,58 +1628,8 @@ URL:https://www.themoviedb.org/movie/1809835
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1813716@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Rongo
-DESCRIPTION:Directed by Finlay Woods\n\nWith plenty of powder to go aroun
- d\, un-ridden waves rolling into secret golden beaches\, and local chara
- cters to greet you with a smile\, six professional athletes make the mos
- t of every moment during an action-packed adventure through Aotearoa\, N
- Z!\n\nhttps://www.themoviedb.org/movie/1813716
-URL:https://www.themoviedb.org/movie/1813716
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1584595@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Zahir
-DESCRIPTION:Directed by Julien Nadiras\n\nWhen Katherine Choong suggested
-  to her friend Éline Le Menestrel that they tackle the Zahir\, a classi
- c route in the Swiss Alps and a demanding gem of the Wendenstöcke\, Él
- ine agreed... on one condition: that they only use sustainable transport
-  to get to the foot of the wall.  As the days passed suspended on the ro
- ck\, they realized the scale of the challenge: intense commitment\, tiny
-  holds\, accumulated fatigue from cycling... every movement became a cha
- llenge.  Between motivation and euphoria\, perseverance and doubt\, woul
- d Katherine and Éline manage to reach their Zahir\, that summit where a
- udacity and wild beauty come together?\n\nhttps://www.themoviedb.org/mov
- ie/1584595
-URL:https://www.themoviedb.org/movie/1584595
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1814885@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Secret Rivers of the Nakanai
-DESCRIPTION:Directed by Alexandre Lopez\n\nIn the village of Ruraï\, in 
- Papua New Guinea\, people tell of a water hidden deep within the Nakanai
-  Mountains so pure that anyone who drinks it is said to gain extraordina
- ry powers. Immersed in the heart of a tropical rainforest\, a team of ca
- vers including the inimitable Cédric Lachat\, set out to uncover this m
- ysterious underground river system.\n\nhttps://www.themoviedb.org/movie/
- 1814885
-URL:https://www.themoviedb.org/movie/1814885
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:movie-1782278@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Obsession: The Beryl Burton Story
@@ -1440,26 +1645,28 @@ URL:https://www.themoviedb.org/movie/1782278
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1645388@doc-radar
-DTSTAMP:20261116T142951Z
+UID:movie-1614912@doc-radar
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
-SUMMARY:The Last of the Lookouts
-DESCRIPTION:Directed by Ryan Wilkes\n\nHigh atop Sinkut Mountain in north
- ern British Columbia\, Bart Vanderlinde begins each summer's day the way
-  he has for the past nine years: scanning the forest for smoke. He's amo
- ng the last lookout people in the province. Where three hundred lookouts
-  once formed an interconnected network across the region\, Bart now ofte
- n keeps watch alone. This is an intimate portrait of a man and a profess
- ion facing obsolescence. The film gives insight into the craft of fire d
- etection while capturing the quiet solitude of a life lived in observati
- on.\n\nhttps://www.themoviedb.org/movie/1645388
-URL:https://www.themoviedb.org/movie/1645388
+SUMMARY:Robson
+DESCRIPTION:Directed by Philip Forsey\n\nTwo of the world’s most accomp
+ lished ski mountaineers\, Christina Lustenberger and Guillaume Pierrel\,
+  have carved their names into history with bold first descents across th
+ e globe. Now\, turning their sights on Mount Robson\, the highest and mo
+ st formidable peak in the Canadian Rockies\, they retrace the steps of p
+ ioneering alpinists who came before them\, pushing the line between past
+  and present. Battling towering walls of ice\, snow and rock\, unpredict
+ able weather\, and the weight of a dream that has challenged generations
+ \, their journey becomes as much about resilience and legacy as it is ab
+ out the pursuit of a descent few have ever dared to imagine.\n\nhttps://
+ www.themoviedb.org/movie/1614912
+URL:https://www.themoviedb.org/movie/1614912
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1807374@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Big Jim: An American on Everest
@@ -1478,8 +1685,57 @@ URL:https://www.themoviedb.org/movie/1807374
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movie-1747364@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Teeth to the Wind
+DESCRIPTION:Directed by Ben Knight\n\nBefore Michael Gardner's death in N
+ epal in 2024\, he and his climbing partner Sam Hennessey had started a f
+ ilm project about their friendship. Remarkable alpinists\, but reluctant
+  filmmakers\, Teeth to the Wind realizes Gardner and Hennessey's origina
+ l vision: a joyful and unassuming glimpse at what they referred to as 
+ “the spirit.”\n\nhttps://www.themoviedb.org/movie/1747364
+URL:https://www.themoviedb.org/movie/1747364
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1645388@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:The Last of the Lookouts
+DESCRIPTION:Directed by Ryan Wilkes\n\nHigh atop Sinkut Mountain in north
+ ern British Columbia\, Bart Vanderlinde begins each summer's day the way
+  he has for the past nine years: scanning the forest for smoke. He's amo
+ ng the last lookout people in the province. Where three hundred lookouts
+  once formed an interconnected network across the region\, Bart now ofte
+ n keeps watch alone. This is an intimate portrait of a man and a profess
+ ion facing obsolescence. The film gives insight into the craft of fire d
+ etection while capturing the quiet solitude of a life lived in observati
+ on.\n\nhttps://www.themoviedb.org/movie/1645388
+URL:https://www.themoviedb.org/movie/1645388
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1807429@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Blank Patterns
+DESCRIPTION:Directed by Alexi Godbout\n\nA collection of athlete portrait
+ s following Jacob Bélanger\, Emma Patterson\, and Ugo Troubat. Through 
+ their individual stories\, the film explores the experiences\, choices\,
+  and communities that shaped the lives they lead today. While each has t
+ aken a different path\, together they reflect the many ways people find 
+ their place within skiing and contribute to the culture in their own way
+ .\n\nhttps://www.themoviedb.org/movie/1807429
+URL:https://www.themoviedb.org/movie/1807429
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movie-1776026@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Borrowed from the Earth
@@ -1496,63 +1752,11 @@ URL:https://www.themoviedb.org/movie/1776026
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1625174@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Glacier's Requiem
-DESCRIPTION:Directed by Saddiq Abubakar\n\nIn isolation on Iceland’s Sn
- æfellsnes Peninsula\, Nigerian-born modular synthesis artist Colloboh t
- ransforms glacial and oceanic recordings into sonic compositions; uncove
- ring a dialogue between ice and sea that reshapes his understanding of c
- onsciousness\, ecological collapse\, and humanity’s place within both.
- \n\nhttps://www.themoviedb.org/movie/1625174
-URL:https://www.themoviedb.org/movie/1625174
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1778412@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Inside the Mountain
-DESCRIPTION:Directed by Jack Homan\n\nIn 1988\, Paul Eastwood and his cli
- mbing partner became the first men to free-climb Britain's deepest open 
- cave shaft\, rising from within the UK's largest underground chamber and
-  traversing around its highest unbroken waterfall\, three times the heig
- ht of Niagara falls. The iconic route will have gone unrepeated for almo
- st 40 years. Decades later a new team of climbers\, Olympian Molly Thomp
- son-Smith and legend Steve McClure\, will tackle the climb once again\,
-  hoping to join the few who have ever free-climbed the route.\n\nhttps:/
- /www.themoviedb.org/movie/1778412
-URL:https://www.themoviedb.org/movie/1778412
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1567157@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:A Mystical Ornithology
-DESCRIPTION:Directed by Jeremy Seifert\n\nImmersed in the songs of blue j
- ays\, yellow-throated warblers\, and red-shouldered hawks on his forty-s
- ix-acre farm in rural South Carolina\, acclaimed poet and ornithologist 
- J. Drew Lanham exchanges calls with the birds that stop over at his home
-  during their seasonal migrations. For Drew\, these creatures are gods\,
-  transcendent beings who summon a response of reverence. Reverberating w
- ith sound\, music\, light\, and ethereal cinematic expression\, A Mystic
- al Ornithology weaves a kinetic texture for the senses and invites you i
- nto a poetic evocation of the paradox of love and grief within the chang
- ing nature of the seasons.\n\nhttps://www.themoviedb.org/movie/1567157
-URL:https://www.themoviedb.org/movie/1567157
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:movie-1650016@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
-SUMMARY:Same Sun - Cycling through Africa
+SUMMARY:Same Sun
 DESCRIPTION:Directed by Fabienne Engel\n\nThe story of Wiebke Lühmann's 
  journey from Freiburg to the Cape of Good Hope. Honest\, raw\, and close
   to the inner and outer challenges of a 430-day bicycle trip. Her journe
@@ -1564,184 +1768,41 @@ URL:https://www.themoviedb.org/movie/1650016
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1806591@doc-radar
-DTSTAMP:20261116T142951Z
+UID:movie-1788139@doc-radar
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
-SUMMARY:Aldo's Raptor Roundup
-DESCRIPTION:Directed by Neil Losin\n\nSix-year old Aldo spends an excitin
- g weekend banding migrating raptors in Cape May\, New Jersey with his fr
- iend John\, a volunteer bander with the Cape May Raptor Banding Project.
- \n\nhttps://www.themoviedb.org/movie/1806591
-URL:https://www.themoviedb.org/movie/1806591
+SUMMARY:Hamm!
+DESCRIPTION:Directed by Tahria Sheather\n\nMeet Lindsey Hamm: the Texan 
+ ‘black sheep’ who found her calling as a mountain guide at 25\, dedi
+ cating her career to others’ dreams. Alongside her mentor and best fri
+ end\, climbing legend Katie Lambert\, she heads to Yosemite Valley to ta
+ ckle her first free climbing project\, Dream Team. But this climb isn’
+ t about making history: it’s a pursuit of self-expression alongside so
+ meone who sees her so clearly she can’t help but be her unabashed self
+ .\n\nhttps://www.themoviedb.org/movie/1788139
+URL:https://www.themoviedb.org/movie/1788139
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1747364@doc-radar
-DTSTAMP:20261116T142951Z
+UID:movie-1814885@doc-radar
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
-SUMMARY:Teeth to the Wind
-DESCRIPTION:Directed by Ben Knight\n\nBefore Michael Gardner's death in N
- epal in 2024\, he and his climbing partner Sam Hennessey had started a f
- ilm project about their friendship. Remarkable alpinists\, but reluctant
-  filmmakers\, Teeth to the Wind realizes Gardner and Hennessey's origina
- l vision: a joyful and unassuming glimpse at what they referred to as 
- “the spirit.”\n\nhttps://www.themoviedb.org/movie/1747364
-URL:https://www.themoviedb.org/movie/1747364
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1816103@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:We Are Cyclists
-DESCRIPTION:Directed by Robin Sansom\n\nThe film traces the origin and gr
- owth of All Bodies on Bikes\, challenging narrow\, performance-driven de
- finitions of cycling and expanding who gets to call themselves a cyclist
- . Rooted in joy\, inclusion\, and collective care\, All Bodies on Bikes 
- proves that these values aren’t radical: they’re essential.\n\nhttps
- ://www.themoviedb.org/movie/1816103
-URL:https://www.themoviedb.org/movie/1816103
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1816291@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Zuma Rock
-DESCRIPTION:Directed by Luke Logan-Malik\n\nRotimi\, an amateur climber a
- nd writer from London with deep family roots in Nigeria sets out to achi
- eve the unthinkable: a first ascent of Zuma Rock\, a 300m monolith consi
- dered sacred by the communities who live in its shadow. To do it\, he en
- lists Olympic climbing champion Shauna Coxsey but neither of them has ev
- er tackled a wall of this scale.\n\nhttps://www.themoviedb.org/movie/181
- 6291
-URL:https://www.themoviedb.org/movie/1816291
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1807882@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Planet Health Stories - Breathe Her In
-DESCRIPTION:Directed by Ava Martinez-Lambert\n\nFor the women and non-bin
- ary runners of 10Ironwomen - a collective addressing the gender imbalanc
- e in endurance sports - Bristol's green trails offer what city streets c
- an't: space to breathe.\n\nhttps://www.themoviedb.org/movie/1807882
-URL:https://www.themoviedb.org/movie/1807882
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1816128@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:We Are Here
-DESCRIPTION:Directed by Carrie Highman\n\nA powerful documentary followin
- g seven Black British women as they step onto the world’s most prestig
- ious trail running stage: The 2025 UTMB World Series Finals in Chamonix.
- \n\nhttps://www.themoviedb.org/movie/1816128
-URL:https://www.themoviedb.org/movie/1816128
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1812053@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Marcus & Me
-DESCRIPTION:Directed by Dominic Gill\n\nAs a participant in the Outdoor I
- nclusion Coalition\, 'little' Marcus explores the less-known corners of 
- his Pittsburgh back yard to seek out opportunities for climbing and conn
- ection with nature.\n\nhttps://www.themoviedb.org/movie/1812053
-URL:https://www.themoviedb.org/movie/1812053
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1631611@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:SILA
-DESCRIPTION:Directed by Ciril Jazbec\n\nSet on an island 600 kilometers n
- orth of the Arctic Circle\, this intimate vérité portrait follows two 
- young Inuit coming of age. Created in close collaboration with a local c
- hildren’s home and filmed in the Greenlandic language\, the story trac
- es identity\, tradition\, loss\, and resilience. Living alongside its pr
- otagonists\, the film observes a fragile passage between deep cultural r
- oots and an uncertain\, rapidly changing world.\n\nhttps://www.themovied
- b.org/movie/1631611
-URL:https://www.themoviedb.org/movie/1631611
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1809154@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Framed
-DESCRIPTION:Directed by Bernardo Giménez\n\nSiebe Vanhee sets out to ons
- ight Voie Petit\, a brutal 12-pitch 8a+ line at 3\,500m on the Grand Cap
- ucin\, completely alone - no partner\, no static ropes\, just lead rope-
- solo technique and a drone circling above. But even a solo mission as a 
- professional climber has a crew: a manager on the phone\, a sponsor wait
- ing for footage\, a director on the glacier\, and Vanhee himself playing
-  climber\, cameraman and storyteller all at once\, selfie-interviewing h
- is own exhaustion pitch by pitch.\n\nhttps://www.themoviedb.org/movie/18
- 09154
-URL:https://www.themoviedb.org/movie/1809154
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1807273@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Beura
-DESCRIPTION:Directed by Gregor D. Sinclair\n\nThe tale of the Cailleach B
- heur\, the Celtic goddess of nature\, storms and winter\, is well known 
- to many in the Gàidhealtachd. Said to have carved the mountains and gle
- ns with ice\, and borne the islands like children on her back\, the Cail
- leach disappeared long ago leaving us only with her song – a sad\, cau
- tionary tale. This Gaelic arts project brings music\, film and verse tog
- ether to reimagine Cailleach’s story for the modern era.\n\nhttps://ww
- w.themoviedb.org/movie/1807273
-URL:https://www.themoviedb.org/movie/1807273
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1816677@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:The Rare Folk 2
-DESCRIPTION:Directed by Joe Barnes\n\nFollow up to The Rare Folk\n\nhttps
- ://www.themoviedb.org/movie/1816677
-URL:https://www.themoviedb.org/movie/1816677
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1749739@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Phantom 814
-DESCRIPTION:Directed by Jake Hanrahan\n\nHeavy Weekend 03: Unique access 
- to the most mysterious organisation in France. Jake Hanrahan travels wit
- h the bizarre syndicate known as "814SSR". They shoot guns\, host fight 
- clubs\, and make money in the underground. Yet still\, they insist they'
- re not a gang and are simply doing hardcore trolling. The truth? Decide 
- for yourself...\n\nhttps://www.themoviedb.org/movie/1749739
-URL:https://www.themoviedb.org/movie/1749739
+SUMMARY:Secret Rivers of the Nakanai
+DESCRIPTION:Directed by Alexandre Lopez\n\nIn the village of Ruraï\, in 
+ Papua New Guinea\, people tell of a water hidden deep within the Nakanai
+  Mountains so pure that anyone who drinks it is said to gain extraordina
+ ry powers. Immersed in the heart of a tropical rainforest\, a team of ca
+ vers including the inimitable Cédric Lachat\, set out to uncover this m
+ ysterious underground river system.\n\nhttps://www.themoviedb.org/movie/
+ 1814885
+URL:https://www.themoviedb.org/movie/1814885
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1807466@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Bloomin' Octopus!
@@ -1754,191 +1815,42 @@ URL:https://www.themoviedb.org/movie/1807466
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1647235@doc-radar
-DTSTAMP:20261116T142951Z
+UID:movie-1584595@doc-radar
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
-SUMMARY:I Follow Rivers
-DESCRIPTION:Directed by Barbora Hollan\n\nMariann Sæther is one of the b
- est whitewater kayakers in the world. Since she was a teenager\, she has
-  challenged expectations within sport and society. When she becomes a mo
- ther\, she is determined she can both be an extreme sports athlete and h
- ave a family. But is life on the river really worth the risk?\n\nhttps:/
- /www.themoviedb.org/movie/1647235
-URL:https://www.themoviedb.org/movie/1647235
+SUMMARY:Zahir
+DESCRIPTION:Directed by Julien Nadiras\n\nWhen Katherine Choong suggested
+  to her friend Éline Le Menestrel that they tackle the Zahir\, a classi
+ c route in the Swiss Alps and a demanding gem of the Wendenstöcke\, Él
+ ine agreed... on one condition: that they only use sustainable transport
+  to get to the foot of the wall.  As the days passed suspended on the ro
+ ck\, they realized the scale of the challenge: intense commitment\, tiny
+  holds\, accumulated fatigue from cycling... every movement became a cha
+ llenge.  Between motivation and euphoria\, perseverance and doubt\, woul
+ d Katherine and Éline manage to reach their Zahir\, that summit where a
+ udacity and wild beauty come together?\n\nhttps://www.themoviedb.org/mov
+ ie/1584595
+URL:https://www.themoviedb.org/movie/1584595
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1810964@doc-radar
-DTSTAMP:20261116T142951Z
+UID:movie-1836608@doc-radar
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
-SUMMARY:It's What You Make It
-DESCRIPTION:Directed by Liam Tristan Hall\n\nLars has figured out what he
-  loves - snowboarding. This film explores his approach to surfstyle carv
- ing and what keeps him coming back after 35 years. For him\, carving bec
- omes a form of expression\, feeling and freedom.\n\nhttps://www.themovie
- db.org/movie/1810964
-URL:https://www.themoviedb.org/movie/1810964
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1816232@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Wild Ice
-DESCRIPTION:Directed by Mike Schwartz\n\nAs winter slowly reveals itself 
- across the Canadian Rockies\, artist and skater Elladj Baldé and photog
- rapher Paul Zizka chase the season’s first wild ice - a journey that b
- ecomes a reflection on freedom\, connection\, and the human desire to mo
- ve through life with intention.\n\nhttps://www.themoviedb.org/movie/1816
- 232
-URL:https://www.themoviedb.org/movie/1816232
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1813390@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Ridgeline
-DESCRIPTION:Directed by Anna Brannon\n\nProfessional musician and compose
- r Liz Derstine heads into the wilderness to chase a very different goal:
-  attempting a self-supported Fastest Known Time on the Pacific Crest Tra
- il.\n\nhttps://www.themoviedb.org/movie/1813390
-URL:https://www.themoviedb.org/movie/1813390
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1815404@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Tiba
-DESCRIPTION:Directed by Mario Ruiz\n\nThis isn't quite a climbing story. 
- It's a pause on the mountain\, seen through the eyes of Tiba\, a young C
- olombian climber whose voice already seems to know a path his feet have 
- only begun to walk. The film follows the quiet bond between the boy and 
- the walls he climbs\, a place where he finds calm\, discipline\, and a f
- reedom rare for someone his age. Up there\, the height turns out to be t
- he least of it.\n\nhttps://www.themoviedb.org/movie/1815404
-URL:https://www.themoviedb.org/movie/1815404
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1810500@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Hotpipe Hillbillies
-DESCRIPTION:Directed by Stephanie Hubbard\n\nA documentary about communit
- y\, resilience\, and finding joy in the most unlikely of places. Against
-  the backdrop of Shoreham’s industrial shoreline\, a diverse crew of s
- urfers gather at an industrial outflow pipe to ride waves that are often
-  messy\, fickle\, and short-lived. This ain’t Cornwall. It sure ain’
- t California. But for this crew\, it’s home\n\nhttps://www.themoviedb.
- org/movie/1810500
-URL:https://www.themoviedb.org/movie/1810500
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1813729@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Roots
-DESCRIPTION:Directed by George Madison\n\nMore than 200 days of the year\
- , you can find local Vermonter and ski patroller Ethan Parrish skiing so
- me of the most extreme terrain in the Vermont backcountry. Ethan is awar
- e of the impact of outsiders on local life\, from the strain on communit
- y to reckless practices in the backcountry. While clearing the land surr
- ounding his great-uncle’s farmhouse\, he dreams of his own future\, li
- ving off the land and skiing Vermont’s Green Mountains. Roots explores
-  his deep connection to the mountains\, the people in his life\, and his
-  home.\n\nhttps://www.themoviedb.org/movie/1813729
-URL:https://www.themoviedb.org/movie/1813729
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1813701@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Rodeo On Ice
-DESCRIPTION:Directed by Lindsey Hagen\n\nWith skijoring poised to become 
- a potential addition to the 2030 Winter Olympics\, lifelong equestrian B
- ritta Nancarrow assembles a team to push her skijoring to the next level
- . The film follows Nancarrow as she trains with skier Mike King and snow
- boarder Sandra Hillen\, taking their on-snow skills to their very first 
- competition.\n\nhttps://www.themoviedb.org/movie/1813701
-URL:https://www.themoviedb.org/movie/1813701
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1814412@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Sam Hodgson - The Story of a Freerider
-DESCRIPTION:Directed by Andre Nutini\n\nThere was never a plan B. Not out
-  of stubbornness\, but because Sam Hodgson never needed one. Growing up 
- on a farm\, somewhere between dirt\, shovels and bikes\, it was clear ea
- rly on: if there’s nothing to ride\, you build it yourself.\n\nhttps:/
- /www.themoviedb.org/movie/1814412
-URL:https://www.themoviedb.org/movie/1814412
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1812004@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:The Long Way Home
-DESCRIPTION:Directed by Amon Barker\n\nKelly Halpin has long dreamed of c
- ompleting a full traverse of the beautiful and seldom travelled Gros Ven
- tre mountain range right in her backyard in Wyoming. The route is 50 mil
- es off-trail over technical terrain and hits every major summit in the r
- ange. After years of scouting and two failed attempts the film shows the
-  power of perseverance and dreaming big while staying close to home.\n\n
- https://www.themoviedb.org/movie/1812004
-URL:https://www.themoviedb.org/movie/1812004
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1810746@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Into the Light
-DESCRIPTION:Directed by Mikey Corker\n\nFollow two young South African su
- rfers whose lives could not be more precarious and whose dreams\, agains
- t all odds\, carry them across an ocean they were never meant to touch. 
- Born from struggle\, but fuelled by possibility\, the story illuminates 
- the belief that sport and education can bridge divides and shows how two
-  young athletes challenge the weight of history.\n\nhttps://www.themovie
- db.org/movie/1810746
-URL:https://www.themoviedb.org/movie/1810746
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1816198@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Wild Camps
-DESCRIPTION:Directed by Stewart Baxter\n\n​​This short film was co-cr
- eated with young people\, all of whom live in Hull\, a city in Northern 
- England which is the least wooded in the whole of the UK. Through poetry
-  and participatory action research\, the youth delve into the impact of 
- nature immersion on a five-day Wild Camp with Rewilding Youth has on the
- m.\n\nhttps://www.themoviedb.org/movie/1816198
-URL:https://www.themoviedb.org/movie/1816198
+SUMMARY:Face to Face
+DESCRIPTION:Directed by David Arnaud\n\nAlpiniste Benjamin Védrines turn
+ s inward\, confronting doubt\, fear and the pursuit of meaning beyond re
+ cords and recognition. His challenge: a solo winter ascent of the legend
+ ary Dru face in the Mont Blanc massif.\n\nhttps://www.themoviedb.org/mov
+ ie/1836608
+URL:https://www.themoviedb.org/movie/1836608
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1808451@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Folk Who Roam
@@ -1951,89 +1863,8 @@ URL:https://www.themoviedb.org/movie/1808451
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1746956@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Find Mòr
-DESCRIPTION:Directed by Steve Small\n\nScotland still has its mysteries r
- oaring in remote glens and sometimes hidden in plain sight. Find Mòr fo
- llows a group of canyoneers over the span of two years as they embark on
-  a journey of exploration into the hidden corners of the Scottish Highla
- nds. The film offers a unique perspective from within the relatively unk
- nown niche community and discovers the myriad motivations that drive thi
- s passion of curiosity. Setting out in search of uncharted canyons\, the
- y find true adventure and forge deep connections to people and place.\n\
- nhttps://www.themoviedb.org/movie/1746956
-URL:https://www.themoviedb.org/movie/1746956
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1814667@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Searching for SuperCrust: The Lost Tapes
-DESCRIPTION:Directed by Chris Burkard\n\nFive cyclists set out to cross E
- urope's largest glacier by bike. An expedition 30 years in the making\, 
- the film explores the past\, present\, and future of Vatnajökull throug
- h the stories of those who have braved the glacier’s icy expanse on tw
- o wheels.\n\nhttps://www.themoviedb.org/movie/1814667
-URL:https://www.themoviedb.org/movie/1814667
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1805455@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:3 Peaks Cyclocross
-DESCRIPTION:Directed by Keenan DesPlanques\n\nFirst run in 1961 by the Br
- adford Cycling Club\, the classic race crosses Pen-y-Ghent\, Whernside a
- nd Ingleborough\, three fells above the River Ribble in the Yorkshire Da
- les. The course is now 61km in length\, with 33km on unsurfaced ground\,
-  28km on road\, and six to eight km that the organisers deem unrideable.
-  Join Lachlan Morton for a cyclocross race like no other.\n\nhttps://www
- .themoviedb.org/movie/1805455
-URL:https://www.themoviedb.org/movie/1805455
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1809124@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Forward
-DESCRIPTION:Directed by Nic Collar\n\nCelebrate the power of adaptive adv
- enture through the inspiring journey of Clay March — a young man with 
- cerebral palsy whose passion for skiing\, surfing\, and exploring the ou
- tdoors knows no bounds. Set against the awe-inspiring landscapes of Brit
- ish Columbia\, Clay\, his triplet brother Tanner\, and a vibrant cast of
-  renowned adaptive athletes set out to defy expectations and redefine wh
- at inclusion in the outdoors truly means.\n\nhttps://www.themoviedb.org/
- movie/1809124
-URL:https://www.themoviedb.org/movie/1809124
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1807429@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Blank Patterns
-DESCRIPTION:Directed by Alexi Godbout\n\nA collection of athlete portrait
- s following Jacob Bélanger\, Emma Patterson\, and Ugo Troubat. Through 
- their individual stories\, the film explores the experiences\, choices\,
-  and communities that shaped the lives they lead today. While each has t
- aken a different path\, together they reflect the many ways people find 
- their place within skiing and contribute to the culture in their own way
- .\n\nhttps://www.themoviedb.org/movie/1807429
-URL:https://www.themoviedb.org/movie/1807429
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:movie-1803403@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Dreamrime
@@ -2050,60 +1881,8 @@ URL:https://www.themoviedb.org/movie/1803403
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1813610@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Ripple
-DESCRIPTION:Directed by Ryder Schwartz\n\nTwo women sit by the lake that 
- raised them and have a conversation about what it means to be a freeride
-  skier. After dedicating their lives to the sport\, they question the me
- aning of it all. More than anything\, this is a story about surrendering
-  to the present moment. A story about being water.\n\nhttps://www.themov
- iedb.org/movie/1813610
-URL:https://www.themoviedb.org/movie/1813610
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1808066@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Chuey
-DESCRIPTION:Directed by Sami Kimberley\n\nSince moving from Malaysia to L
- ondon in the 1970s\, Malaysian-Chinese Buddhist and therapist Chuey has 
- transformed the garden of her family home into a sanctuary of global flo
- ra; blending plants from across continents\, her garden and personal sto
- ry entwine in quiet narratives of migration\, memory\, and finding belon
- ging. Set in the suburbs of North-West London as summer winds down\, thi
- s meditative short invites us into her intimate reflections\, offering a
-  story of resilience\, unity\, and nature's power to dissolve barriers.
-  \n\nhttps://www.themoviedb.org/movie/1808066
-URL:https://www.themoviedb.org/movie/1808066
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1807886@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Building Apollo 13
-DESCRIPTION:Directed by Bianca Fidani\n\nWhat begins as a challenge on th
- e rock becomes a profound process of dedication and commitment. Caro Nor
- th\, Fay Manners\, Rocio Rodriguez Guiñazú and Belén Prados devote th
- eir time\, bodies\, and hearts to opening a new route in a remote place\
- , Turbio IV in Patagonia\, Argentina\, building not only a challenge but
-  also a way of inhabiting and sharing the mountain. What makes it unique
-  is their willingness to dedicate the necessary time and care to leave t
- he route immaculate and safe for other climbers to enjoy; not simply to 
- climb a wall\, but to create something that can be shared with others.\n
- \nhttps://www.themoviedb.org/movie/1807886
-URL:https://www.themoviedb.org/movie/1807886
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:movie-1700871@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:The Oldest Munro Bagger
@@ -2117,42 +1896,133 @@ URL:https://www.themoviedb.org/movie/1700871
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1805666@doc-radar
-DTSTAMP:20261116T142951Z
+UID:movie-1816291@doc-radar
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
-SUMMARY:75 Seconds
-DESCRIPTION:Directed by Marco Tribelhorn\n\nOn a foggy March evening in N
- orway\, freeskier Jacob Wester triggers an avalanche and is swept off a 
- cliff. For 75 seconds\, he fights for his life inside a roaring mass of 
- snow\, while his wife Sofia waits in silence below. This is an account o
- f chaos\, fear\, and hope inside an avalanche.\n\nhttps://www.themoviedb
- .org/movie/1805666
-URL:https://www.themoviedb.org/movie/1805666
+SUMMARY:Zuma Rock
+DESCRIPTION:Directed by Luke Logan-Malik\n\nRotimi\, an amateur climber a
+ nd writer from London with deep family roots in Nigeria\, sets out to ac
+ hieve the unthinkable: a first ascent of Zuma Rock\, a 300m monolith con
+ sidered sacred by the communities who live in its shadow. To do it\, he 
+ enlists Olympic climbing champion Shauna Coxsey but neither of them has 
+ ever tackled a wall of this scale.\n\nhttps://www.themoviedb.org/movie/1
+ 816291
+URL:https://www.themoviedb.org/movie/1816291
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1797220@doc-radar
-DTSTAMP:20261116T142951Z
+UID:movie-1746956@doc-radar
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
-SUMMARY:Against the Clock
-DESCRIPTION:Directed by John Baikie\n\nA short documentary exploring the 
- life and passion of cyclist Alasdair Washington. Blending race footage w
- ith moments of personal reflection\, the film offers an honest portrait 
- of his lasting connection to the sport. It looks at the discipline\, det
- ermination and enjoyment that continue to fuel his competitive spirit. R
- ather than focusing on results alone\, the story captures the essence of
-  what it means to keep showing up and pushing forward. What keeps the wh
- eels turning when time refuses to slow down? Both intimate and authentic
- \, the film celebrates a lifelong passion for cycling and community.\n\n
- https://www.themoviedb.org/movie/1797220
-URL:https://www.themoviedb.org/movie/1797220
+SUMMARY:Find Mòr
+DESCRIPTION:Directed by Steve Small\n\nScotland still has its mysteries r
+ oaring in remote glens and sometimes hidden in plain sight. Find Mòr fo
+ llows a group of canyoneers over the span of two years as they embark on
+  a journey of exploration into the hidden corners of the Scottish Highla
+ nds. The film offers a unique perspective from within the relatively unk
+ nown niche community and discovers the myriad motivations that drive thi
+ s passion of curiosity. Setting out in search of uncharted canyons\, the
+ y find true adventure and forge deep connections to people and place.\n\
+ nhttps://www.themoviedb.org/movie/1746956
+URL:https://www.themoviedb.org/movie/1746956
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1807273@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Beura
+DESCRIPTION:Directed by Gregor D. Sinclair\n\nThe tale of the Cailleach B
+ heur\, the Celtic goddess of nature\, storms and winter\, is well known 
+ to many in the Gàidhealtachd. Said to have carved the mountains and gle
+ ns with ice\, and borne the islands like children on her back\, the Cail
+ leach disappeared long ago leaving us only with her song – a sad\, cau
+ tionary tale. This Gaelic arts project brings music\, film and verse tog
+ ether to reimagine Cailleach’s story for the modern era.\n\nhttps://ww
+ w.themoviedb.org/movie/1807273
+URL:https://www.themoviedb.org/movie/1807273
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1749739@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Phantom 814
+DESCRIPTION:Directed by Jake Hanrahan\n\nHeavy Weekend 03: Unique access 
+ to the most mysterious organisation in France. Jake Hanrahan travels wit
+ h the bizarre syndicate known as "814SSR". They shoot guns\, host fight 
+ clubs\, and make money in the underground. Yet still\, they insist they'
+ re not a gang and are simply doing hardcore trolling. The truth? Decide 
+ for yourself...\n\nhttps://www.themoviedb.org/movie/1749739
+URL:https://www.themoviedb.org/movie/1749739
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1806591@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Aldo's Raptor Roundup
+DESCRIPTION:Directed by Neil Losin\n\nSix-year old Aldo spends an excitin
+ g weekend banding migrating raptors in Cape May\, New Jersey with his fr
+ iend John\, a volunteer bander with the Cape May Raptor Banding Project.
+ \n\nhttps://www.themoviedb.org/movie/1806591
+URL:https://www.themoviedb.org/movie/1806591
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1631611@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:SILA
+DESCRIPTION:Directed by Ciril Jazbec\n\nSet on an island 600 kilometers n
+ orth of the Arctic Circle\, this intimate vérité portrait follows two 
+ young Inuit coming of age. Created in close collaboration with a local c
+ hildren’s home and filmed in the Greenlandic language\, the story trac
+ es identity\, tradition\, loss\, and resilience. Living alongside its pr
+ otagonists\, the film observes a fragile passage between deep cultural r
+ oots and an uncertain\, rapidly changing world.\n\nhttps://www.themovied
+ b.org/movie/1631611
+URL:https://www.themoviedb.org/movie/1631611
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1813716@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Rongo
+DESCRIPTION:Directed by Finlay Woods\n\nWith plenty of powder to go aroun
+ d\, un-ridden waves rolling into secret golden beaches\, and local chara
+ cters to greet you with a smile\, six professional athletes make the mos
+ t of every moment during an action-packed adventure through Aotearoa\, N
+ Z!\n\nhttps://www.themoviedb.org/movie/1813716
+URL:https://www.themoviedb.org/movie/1813716
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1625174@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Glacier's Requiem
+DESCRIPTION:Directed by Saddiq Abubakar\n\nIn isolation on Iceland’s Sn
+ æfellsnes Peninsula\, Nigerian-born modular synthesis artist Colloboh t
+ ransforms glacial and oceanic recordings into sonic compositions; uncove
+ ring a dialogue between ice and sea that reshapes his understanding of c
+ onsciousness\, ecological collapse\, and humanity’s place within both.
+ \n\nhttps://www.themoviedb.org/movie/1625174
+URL:https://www.themoviedb.org/movie/1625174
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1807188@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Bas Van Steenbergen - Interlude
@@ -2164,23 +2034,56 @@ URL:https://www.themoviedb.org/movie/1807188
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1807922@doc-radar
-DTSTAMP:20261116T142951Z
+UID:movie-1814667@doc-radar
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
-SUMMARY:Casey
-DESCRIPTION:Directed by Erica Gianesini\n\nCasey is a young woman on a jo
- urney of self-empowerment\, shaped by community and a fierce love for sk
- ateboarding. This short film is a tribute to trans+ joy and the spaces t
- hat allow people to be unapologetically themselves. Made in collaboratio
- n with Transkaters and Not A Phase charity.\n\nhttps://www.themoviedb.or
- g/movie/1807922
-URL:https://www.themoviedb.org/movie/1807922
+SUMMARY:Searching for SuperCrust: The Lost Tapes
+DESCRIPTION:Directed by Chris Burkard\n\nFive cyclists set out to cross E
+ urope's largest glacier by bike. An expedition 30 years in the making\, 
+ the film explores the past\, present\, and future of Vatnajökull throug
+ h the stories of those who have braved the glacier’s icy expanse on tw
+ o wheels.\n\nhttps://www.themoviedb.org/movie/1814667
+URL:https://www.themoviedb.org/movie/1814667
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1813610@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Ripple
+DESCRIPTION:Directed by Ryder Schwartz\n\nTwo women sit by the lake that 
+ raised them and have a conversation about what it means to be a freeride
+  skier. After dedicating their lives to the sport\, they question the me
+ aning of it all. More than anything\, this is a story about surrendering
+  to the present moment. A story about being water.\n\nhttps://www.themov
+ iedb.org/movie/1813610
+URL:https://www.themoviedb.org/movie/1813610
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1831188@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Extinction
+DESCRIPTION:For over five years\, Save Windermere has campaigned to end s
+ ewage pollution in Windermere\, exposing the scale of the problem\, chal
+ lenging those responsible and bringing the plight of the lake to nationa
+ l attention. This work culminated in the publication of the landmark Onl
+ y Rainwater into Windermere feasibility study\, demonstrating how sewage
+  pollution could be eliminated from Windermere and its surrounding catch
+ ment. Released at a pivotal moment for Windermere’s future\, this film
+  features extraordinary cinematography and the voices of those whose liv
+ es are deeply connected to the lake.\n\nhttps://www.themoviedb.org/movie
+ /1831188
+URL:https://www.themoviedb.org/movie/1831188
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1700311@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:The Anti Expedition
@@ -2200,8 +2103,85 @@ URL:https://www.themoviedb.org/movie/1700311
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movie-1813390@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Ridgeline
+DESCRIPTION:Directed by Anna Brannon\n\nProfessional musician and compose
+ r Liz Derstine heads into the wilderness to chase a very different goal:
+  attempting a self-supported Fastest Known Time on the Pacific Crest Tra
+ il.\n\nhttps://www.themoviedb.org/movie/1813390
+URL:https://www.themoviedb.org/movie/1813390
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1812004@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:The Long Way Home
+DESCRIPTION:Directed by Amon Barker\n\nKelly Halpin has long dreamed of c
+ ompleting a full traverse of the beautiful and seldom travelled Gros Ven
+ tre mountain range right in her backyard in Wyoming. The route is 50 mil
+ es off-trail over technical terrain and hits every major summit in the r
+ ange. After years of scouting and two failed attempts the film shows the
+  power of perseverance and dreaming big while staying close to home.\n\n
+ https://www.themoviedb.org/movie/1812004
+URL:https://www.themoviedb.org/movie/1812004
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1813729@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Roots
+DESCRIPTION:Directed by George Madison\n\nMore than 200 days of the year\
+ , you can find local Vermonter and ski patroller Ethan Parrish skiing so
+ me of the most extreme terrain in the Vermont backcountry. Ethan is awar
+ e of the impact of outsiders on local life\, from the strain on communit
+ y to reckless practices in the backcountry. While clearing the land surr
+ ounding his great-uncle’s farmhouse\, he dreams of his own future\, li
+ ving off the land and skiing Vermont’s Green Mountains. Roots explores
+  his deep connection to the mountains\, the people in his life\, and his
+  home.\n\nhttps://www.themoviedb.org/movie/1813729
+URL:https://www.themoviedb.org/movie/1813729
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1797220@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Against the Clock
+DESCRIPTION:Directed by John Baikie\n\nA short documentary exploring the 
+ life and passion of cyclist Alasdair Washington. Blending race footage w
+ ith moments of personal reflection\, the film offers an honest portrait 
+ of his lasting connection to the sport. It looks at the discipline\, det
+ ermination and enjoyment that continue to fuel his competitive spirit. R
+ ather than focusing on results alone\, the story captures the essence of
+  what it means to keep showing up and pushing forward. What keeps the wh
+ eels turning when time refuses to slow down? Both intimate and authentic
+ \, the film celebrates a lifelong passion for cycling and community.\n\n
+ https://www.themoviedb.org/movie/1797220
+URL:https://www.themoviedb.org/movie/1797220
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1816677@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:The Rare Folk 2
+DESCRIPTION:Directed by Joe Barnes\n\nFollow up to The Rare Folk\n\nhttps
+ ://www.themoviedb.org/movie/1816677
+URL:https://www.themoviedb.org/movie/1816677
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movie-1807143@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:The Art of Hold Shaping
@@ -2214,24 +2194,37 @@ URL:https://www.themoviedb.org/movie/1807143
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1812678@doc-radar
-DTSTAMP:20261116T142951Z
+UID:movie-1232143@doc-radar
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
-SUMMARY:Not Just Running
-DESCRIPTION:Directed by Joel Badia Vila\n\nAn intimate portrait of an ath
- lete who finds in movement a way to understand herself\, grow\, and cont
- inue shaping her own path. Through her preparation\, training sessions\,
-  and the quiet moments that come before competition\, the film approache
- s Joyce Njeru not only as an elite runner\, but as a person shaped by he
- r culture\, determination\, discipline\, and a deep connection with the 
- terrain.\n\nhttps://www.themoviedb.org/movie/1812678
-URL:https://www.themoviedb.org/movie/1812678
+SUMMARY:Embracing the Grim
+DESCRIPTION:Directed by Aleksandra Janiak\n\nFollows Line van den Berg an
+ d Fay Manners to the ephemeral landscapes of the Scottish Highlands\, on
+  an ambitious mixed climbing mission beset by typically fickle weather. 
+ Despite the numerous obstacles they encountered\, the most unexpected tw
+ ist was yet to come. Tragically\, since filming\, Line lost her life in 
+ an avalanche in the Swiss Alps. The film was finished in her memory.\n\n
+ https://www.themoviedb.org/movie/1232143
+URL:https://www.themoviedb.org/movie/1232143
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1807882@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Planet Health Stories - Breathe Her In
+DESCRIPTION:Directed by Ava Martinez-Lambert\n\nFor the women and non-bin
+ ary runners of 10Ironwomen - a collective addressing the gender imbalanc
+ e in endurance sports - Bristol's green trails offer what city streets c
+ an't: space to breathe.\n\nhttps://www.themoviedb.org/movie/1807882
+URL:https://www.themoviedb.org/movie/1807882
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1803682@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:The Kelp Collector
@@ -2247,8 +2240,323 @@ URL:https://www.themoviedb.org/movie/1803682
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movie-1816128@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:We Are Here
+DESCRIPTION:Directed by Carrie Highman\n\nA powerful documentary followin
+ g seven Black British women as they step onto the world’s most prestig
+ ious trail running stage: The 2025 UTMB World Series Finals in Chamonix.
+ \n\nhttps://www.themoviedb.org/movie/1816128
+URL:https://www.themoviedb.org/movie/1816128
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1812678@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Not Just Running
+DESCRIPTION:Directed by Joel Badia Vila\n\nAn intimate portrait of an ath
+ lete who finds in movement a way to understand herself\, grow\, and cont
+ inue shaping her own path. Through her preparation\, training sessions\,
+  and the quiet moments that come before competition\, the film approache
+ s Joyce Njeru not only as an elite runner\, but as a person shaped by he
+ r culture\, determination\, discipline\, and a deep connection with the 
+ terrain.\n\nhttps://www.themoviedb.org/movie/1812678
+URL:https://www.themoviedb.org/movie/1812678
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1647235@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:I Follow Rivers
+DESCRIPTION:Directed by Barbora Hollan\n\nMariann Sæther is one of the b
+ est whitewater kayakers in the world. Since she was a teenager\, she has
+  challenged expectations within sport and society. When she becomes a mo
+ ther\, she is determined she can both be an extreme sports athlete and h
+ ave a family. But is life on the river really worth the risk?\n\nhttps:/
+ /www.themoviedb.org/movie/1647235
+URL:https://www.themoviedb.org/movie/1647235
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1810500@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Hotpipe Hillbillies
+DESCRIPTION:Directed by Stephanie Hubbard\n\nA documentary about communit
+ y\, resilience\, and finding joy in the most unlikely of places. Against
+  the backdrop of Shoreham’s industrial shoreline\, a diverse crew of s
+ urfers gather at an industrial outflow pipe to ride waves that are often
+  messy\, fickle\, and short-lived. This ain’t Cornwall. It sure ain’
+ t California. But for this crew\, it’s home\n\nhttps://www.themoviedb.
+ org/movie/1810500
+URL:https://www.themoviedb.org/movie/1810500
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1807886@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Building Apollo 13
+DESCRIPTION:Directed by Bianca Fidani\n\nWhat begins as a challenge on th
+ e rock becomes a profound process of dedication and commitment. Caro Nor
+ th\, Fay Manners\, Rocio Rodriguez Guiñazú and Belén Prados devote th
+ eir time\, bodies\, and hearts to opening a new route in a remote place\
+ , Turbio IV in Patagonia\, Argentina\, building not only a challenge but
+  also a way of inhabiting and sharing the mountain. What makes it unique
+  is their willingness to dedicate the necessary time and care to leave t
+ he route immaculate and safe for other climbers to enjoy; not simply to 
+ climb a wall\, but to create something that can be shared with others.\n
+ \nhttps://www.themoviedb.org/movie/1807886
+URL:https://www.themoviedb.org/movie/1807886
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1810746@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Into the Light
+DESCRIPTION:Directed by Mikey Corker\n\nFollow two young South African su
+ rfers whose lives could not be more precarious and whose dreams\, agains
+ t all odds\, carry them across an ocean they were never meant to touch. 
+ Born from struggle\, but fuelled by possibility\, the story illuminates 
+ the belief that sport and education can bridge divides and shows how two
+  young athletes challenge the weight of history.\n\nhttps://www.themovie
+ db.org/movie/1810746
+URL:https://www.themoviedb.org/movie/1810746
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1809124@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Forward
+DESCRIPTION:Directed by Nic Collar\n\nCelebrate the power of adaptive adv
+ enture through the inspiring journey of Clay March — a young man with 
+ cerebral palsy whose passion for skiing\, surfing\, and exploring the ou
+ tdoors knows no bounds. Set against the awe-inspiring landscapes of Brit
+ ish Columbia\, Clay\, his triplet brother Tanner\, and a vibrant cast of
+  renowned adaptive athletes set out to defy expectations and redefine wh
+ at inclusion in the outdoors truly means.\n\nhttps://www.themoviedb.org/
+ movie/1809124
+URL:https://www.themoviedb.org/movie/1809124
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1805666@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:75 Seconds
+DESCRIPTION:Directed by Marco Tribelhorn\n\nOn a foggy March evening in N
+ orway\, freeskier Jacob Wester triggers an avalanche and is swept off a 
+ cliff. For 75 seconds\, he fights for his life inside a roaring mass of 
+ snow\, while his wife Sofia waits in silence below. This is an account o
+ f chaos\, fear\, and hope inside an avalanche.\n\nhttps://www.themoviedb
+ .org/movie/1805666
+URL:https://www.themoviedb.org/movie/1805666
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1816232@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Wild Ice
+DESCRIPTION:Directed by Mike Schwartz\n\nAs winter slowly reveals itself 
+ across the Canadian Rockies\, artist and skater Elladj Baldé and photog
+ rapher Paul Zizka chase the season’s first wild ice - a journey that b
+ ecomes a reflection on freedom\, connection\, and the human desire to mo
+ ve through life with intention.\n\nhttps://www.themoviedb.org/movie/1816
+ 232
+URL:https://www.themoviedb.org/movie/1816232
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1807922@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Casey
+DESCRIPTION:Directed by Erica Gianesini\n\nCasey is a young woman on a jo
+ urney of self-empowerment\, shaped by community and a fierce love for sk
+ ateboarding. This short film is a tribute to trans+ joy and the spaces t
+ hat allow people to be unapologetically themselves. Made in collaboratio
+ n with Transkaters and Not A Phase charity.\n\nhttps://www.themoviedb.or
+ g/movie/1807922
+URL:https://www.themoviedb.org/movie/1807922
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1812053@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Marcus & Me
+DESCRIPTION:Directed by Dominic Gill\n\nAs a participant in the Outdoor I
+ nclusion Coalition\, 'little' Marcus explores the less-known corners of 
+ his Pittsburgh back yard to seek out opportunities for climbing and conn
+ ection with nature.\n\nhttps://www.themoviedb.org/movie/1812053
+URL:https://www.themoviedb.org/movie/1812053
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1813701@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Rodeo On Ice
+DESCRIPTION:Directed by Lindsey Hagen\n\nWith skijoring poised to become 
+ a potential addition to the 2030 Winter Olympics\, lifelong equestrian B
+ ritta Nancarrow assembles a team to push her skijoring to the next level
+ . The film follows Nancarrow as she trains with skier Mike King and snow
+ boarder Sandra Hillen\, taking their on-snow skills to their very first 
+ competition.\n\nhttps://www.themoviedb.org/movie/1813701
+URL:https://www.themoviedb.org/movie/1813701
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1810964@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:It's What You Make It
+DESCRIPTION:Directed by Liam Tristan Hall\n\nLars has figured out what he
+  loves - snowboarding. This film explores his approach to surfstyle carv
+ ing and what keeps him coming back after 35 years. For him\, carving bec
+ omes a form of expression\, feeling and freedom.\n\nhttps://www.themovie
+ db.org/movie/1810964
+URL:https://www.themoviedb.org/movie/1810964
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1816198@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Wild Camps
+DESCRIPTION:Directed by Stewart Baxter\n\n​​This short film was co-cr
+ eated with young people\, all of whom live in Hull\, a city in Northern 
+ England which is the least wooded in the whole of the UK. Through poetry
+  and participatory action research\, the youth delve into the impact of 
+ nature immersion on a five-day Wild Camp with Rewilding Youth has on the
+ m.\n\nhttps://www.themoviedb.org/movie/1816198
+URL:https://www.themoviedb.org/movie/1816198
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1815404@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Tiba
+DESCRIPTION:Directed by Mario Ruiz\n\nThis isn't quite a climbing story. 
+ It's a pause on the mountain\, seen through the eyes of Tiba\, a young C
+ olombian climber whose voice already seems to know a path his feet have 
+ only begun to walk. The film follows the quiet bond between the boy and 
+ the walls he climbs\, a place where he finds calm\, discipline\, and a f
+ reedom rare for someone his age. Up there\, the height turns out to be t
+ he least of it.\n\nhttps://www.themoviedb.org/movie/1815404
+URL:https://www.themoviedb.org/movie/1815404
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1567157@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:A Mystical Ornithology
+DESCRIPTION:Directed by Jeremy Seifert\n\nImmersed in the songs of blue j
+ ays\, yellow-throated warblers\, and red-shouldered hawks on his forty-s
+ ix-acre farm in rural South Carolina\, acclaimed poet and ornithologist 
+ J. Drew Lanham exchanges calls with the birds that stop over at his home
+  during their seasonal migrations. For Drew\, these creatures are gods\,
+  transcendent beings who summon a response of reverence. Reverberating w
+ ith sound\, music\, light\, and ethereal cinematic expression\, A Mystic
+ al Ornithology weaves a kinetic texture for the senses and invites you i
+ nto a poetic evocation of the paradox of love and grief within the chang
+ ing nature of the seasons.\n\nhttps://www.themoviedb.org/movie/1567157
+URL:https://www.themoviedb.org/movie/1567157
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1809154@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Framed
+DESCRIPTION:Directed by Bernardo Giménez\n\nSiebe Vanhee sets out to ons
+ ight Voie Petit\, a brutal 12-pitch 8a+ line at 3\,500m on the Grand Cap
+ ucin\, completely alone - no partner\, no static ropes\, just lead rope-
+ solo technique and a drone circling above. But even a solo mission as a 
+ professional climber has a crew: a manager on the phone\, a sponsor wait
+ ing for footage\, a director on the glacier\, and Vanhee himself playing
+  climber\, cameraman and storyteller all at once\, selfie-interviewing h
+ is own exhaustion pitch by pitch.\n\nhttps://www.themoviedb.org/movie/18
+ 09154
+URL:https://www.themoviedb.org/movie/1809154
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1814412@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Sam Hodgson - The Story of a Freerider
+DESCRIPTION:Directed by Andre Nutini\n\nThere was never a plan B. Not out
+  of stubbornness\, but because Sam Hodgson never needed one. Growing up 
+ on a farm\, somewhere between dirt\, shovels and bikes\, it was clear ea
+ rly on: if there’s nothing to ride\, you build it yourself.\n\nhttps:/
+ /www.themoviedb.org/movie/1814412
+URL:https://www.themoviedb.org/movie/1814412
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1805455@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:3 Peaks Cyclocross
+DESCRIPTION:Directed by Keenan DesPlanques\n\nFirst run in 1961 by the Br
+ adford Cycling Club\, the classic race crosses Pen-y-Ghent\, Whernside a
+ nd Ingleborough\, three fells above the River Ribble in the Yorkshire Da
+ les. The course is now 61km in length\, with 33km on unsurfaced ground\,
+  28km on road\, and six to eight km that the organisers deem unrideable.
+  Join Lachlan Morton for a cyclocross race like no other.\n\nhttps://www
+ .themoviedb.org/movie/1805455
+URL:https://www.themoviedb.org/movie/1805455
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1808066@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Chuey
+DESCRIPTION:Directed by Sami Kimberley\n\nSince moving from Malaysia to L
+ ondon in the 1970s\, Malaysian-Chinese Buddhist and therapist Chuey has 
+ transformed the garden of her family home into a sanctuary of global flo
+ ra; blending plants from across continents\, her garden and personal sto
+ ry entwine in quiet narratives of migration\, memory\, and finding belon
+ ging. Set in the suburbs of North-West London as summer winds down\, thi
+ s meditative short invites us into her intimate reflections\, offering a
+  story of resilience\, unity\, and nature's power to dissolve barriers.
+  \n\nhttps://www.themoviedb.org/movie/1808066
+URL:https://www.themoviedb.org/movie/1808066
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movie-1808194@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Elsewhere: Randi Skaug
@@ -2265,8 +2573,46 @@ URL:https://www.themoviedb.org/movie/1808194
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movie-1816103@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:We Are Cyclists
+DESCRIPTION:Directed by Robin Sansom\n\nThe film traces the origin and gr
+ owth of All Bodies on Bikes\, challenging narrow\, performance-driven de
+ finitions of cycling and expanding who gets to call themselves a cyclist
+ . Rooted in joy\, inclusion\, and collective care\, All Bodies on Bikes 
+ proves that these values aren’t radical: they’re essential.\n\nhttps
+ ://www.themoviedb.org/movie/1816103
+URL:https://www.themoviedb.org/movie/1816103
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1839113@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Tse Noutra
+DESCRIPTION:Follows Jérémie Heitz in his home mountains of Les Marecott
+ es\, Switzerland.\n\nhttps://www.themoviedb.org/movie/1839113
+URL:https://www.themoviedb.org/movie/1839113
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1839060@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Cliff Dreams
+DESCRIPTION:Climbers Molly Thompson-Smith and Fay Manners on a search for
+  Ireland's wildest sea cliffs.\n\nhttps://www.themoviedb.org/movie/18390
+ 60
+URL:https://www.themoviedb.org/movie/1839060
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movie-1808054@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:CeCe's Way
@@ -2279,24 +2625,8 @@ URL:https://www.themoviedb.org/movie/1808054
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1786136@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
-SUMMARY:The Lost Cache
-DESCRIPTION:Directed by Todd Jones\n\nHistory\, science and exploration c
- onverged in a quest to find the lost camera of one of climbing’s most 
- iconic photographers and cartographers\, Bradford Washburn. Set against 
- the backdrop of the pioneering lensmen’s storied 1937 Mount Lucania ex
- pedition\, this film blurs the lines between adventure documentary\, tre
- asure hunt and meditation on why we risk everything to chase the improba
- ble.\n\nhttps://www.themoviedb.org/movie/1786136
-URL:https://www.themoviedb.org/movie/1786136
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:movie-1647346@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:You Told Us To Talk About the Weather
@@ -2314,22 +2644,8 @@ URL:https://www.themoviedb.org/movie/1647346
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1686182@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
-SUMMARY:Skyclimber: Scaling the Eiffel Tower
-DESCRIPTION:Directed by Nick Hardie\n\nUrban free climber Adam Lockwood a
- ttempts to scale the Eiffel Tower in a documentary that is equal parts h
- igh-altitude adventure and intimate personal portrait. A film that build
- s its tension with the precision of a heist movie\, mapping every step o
- f an audacious ascent.\n\nhttps://www.themoviedb.org/movie/1686182
-URL:https://www.themoviedb.org/movie/1686182
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:movie-1643130@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Remember the Summit
@@ -2346,8 +2662,22 @@ URL:https://www.themoviedb.org/movie/1643130
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movie-1686182@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:Skyclimber: Scaling the Eiffel Tower
+DESCRIPTION:Directed by Nick Hardie\n\nUrban free climber Adam Lockwood a
+ ttempts to scale the Eiffel Tower in a documentary that is equal parts h
+ igh-altitude adventure and intimate personal portrait. A film that build
+ s its tension with the precision of a heist movie\, mapping every step o
+ f an audacious ascent.\n\nhttps://www.themoviedb.org/movie/1686182
+URL:https://www.themoviedb.org/movie/1686182
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movie-1679802@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Excalibur\, A Pursuit in Process
@@ -2365,20 +2695,42 @@ URL:https://www.themoviedb.org/movie/1679802
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1806534@doc-radar
-DTSTAMP:20261116T142951Z
+UID:movie-1786136@doc-radar
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
-SUMMARY:Alaska
-DESCRIPTION:Directed by Finlay Woods\n\nJoin us for glacier camping and s
- kiing big lines in remote Alaska.\n\nhttps://www.themoviedb.org/movie/18
- 06534
-URL:https://www.themoviedb.org/movie/1806534
+SUMMARY:The Lost Cache
+DESCRIPTION:Directed by Todd Jones\n\nHistory\, science and exploration c
+ onverged in a quest to find the lost camera of one of climbing’s most 
+ iconic photographers and cartographers\, Bradford Washburn. Set against 
+ the backdrop of the pioneering lensmen’s storied 1937 Mount Lucania ex
+ pedition\, this film blurs the lines between adventure documentary\, tre
+ asure hunt and meditation on why we risk everything to chase the improba
+ ble.\n\nhttps://www.themoviedb.org/movie/1786136
+URL:https://www.themoviedb.org/movie/1786136
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1798883@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:The Five Treasures of the Snows
+DESCRIPTION:Directed by Dom Bush\n\nIn 1955\, the world’s third-highest
+  mountain\, Kangchenjunga\, was climbed to within five metres of its sum
+ mit by an expedition led by Charles Evans. They stopped just short out o
+ f respect for local beliefs that a protective deity lived there\, provid
+ ing the mountain communities with good harvests and wellbeing. This shor
+ t film recounts the story of this landmark ascent and explores its cultu
+ ral significance in the development of mountaineering\, spotlighting the
+  role of the fully integrated Sherpa team and the contribution of workin
+ g-class climber Joe Brown.\n\nhttps://www.themoviedb.org/movie/1798883
+URL:https://www.themoviedb.org/movie/1798883
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1648243@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Black Eyes
@@ -2391,25 +2743,22 @@ URL:https://www.themoviedb.org/movie/1648243
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1816156@doc-radar
-DTSTAMP:20261116T142951Z
+UID:movie-1833441@doc-radar
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
-SUMMARY:We Belong
-DESCRIPTION:Directed by Milo Zanecchia\n\nFeaturing On para athlete Zach 
- Friedley and 2x paralympian Dani Aravich\, this film tracks the rise of 
- para-athletes in the mountains as trail running races update their polic
- ies. The story focuses on Jahir\, an Ecuadorian runner born with one leg
- \, as he targets the UTMB OCC race. Through his eyes and with insights f
- rom UTMB race organizer\, we witness the evolution of trail running and 
- the vital importance of representation on the course.\n\nhttps://www.the
- moviedb.org/movie/1816156
-URL:https://www.themoviedb.org/movie/1816156
+SUMMARY:The Sea Crimson Like Fire And The Glorious Sunsets
+DESCRIPTION:Directed by FMDS\n\n“Inspired by the final chapter of Ulyss
+ es ‘Penelope’\, I made this film to try to recreate how it feels lik
+ e to prepare to go to sleep\, the two or so minutes one can remember in 
+ bed from the night before.”\n\nhttps://www.themoviedb.org/movie/183344
+ 1
+URL:https://www.themoviedb.org/movie/1833441
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1815023@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Slower Steps
@@ -2423,69 +2772,8 @@ URL:https://www.themoviedb.org/movie/1815023
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1815437@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
-SUMMARY:Touch Some Soil
-DESCRIPTION:Directed by Erika Lau\n\nIn the centre of a rapidly moving ci
- ty\, an urban farmer teaches us what it means to slow down. Set within a
-  community farm\, the film explores how South Asian growing\, cultural m
- emory\, and collective care create a space of belonging\, while also spe
- aking to the deeper questions of food justice in the city.\n\nhttps://ww
- w.themoviedb.org/movie/1815437
-URL:https://www.themoviedb.org/movie/1815437
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1822817@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
-SUMMARY:Axes and Orchids
-DESCRIPTION:Directed by Ben Menashe\n\nIn a limestone quarry near Matlock
- \, two worlds meet - the sharp clang of ice tools on rock\, and the deli
- cate bloom of wild orchids clinging to the same walls. A beautiful outdo
- or sport climbing\, dry tooling and caving venue run by climbers\, for c
- limbers - isn't that the dream? ⁠When father and son team Nick and Sam
-  Lister discovered that Masson Lees Quarry above Matlock in Derbyshire w
- as up for sale\, they decided to make that dream a reality.⁠\n\nhttps:
- //www.themoviedb.org/movie/1822817
-URL:https://www.themoviedb.org/movie/1822817
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1801245@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
-SUMMARY:The Impossible Journey
-DESCRIPTION:Directed by Mike Douglas\n\nIn 2013 Danish adventurer\, Thor 
- Pedersen\, left his loved ones behind and set off in an attempt to becom
- e the first person to visit every country in the world without flying. H
- e wanted adventure\, a title\, and to show that the world is a much bett
- er place than is portrayed in the news. He got an experience that tested
-  every layer of him as a human being.\n\nhttps://www.themoviedb.org/movi
- e/1801245
-URL:https://www.themoviedb.org/movie/1801245
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1731654@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
-SUMMARY:Hunter's Moon
-DESCRIPTION:Directed by Guillaume Pierrel\n\nSki mountaineers Christina 
- ‘Lusti’ Lustenberger and Guillaume ‘Gee’ Pierrel carve a first s
- ki descent on New Zealand's Aoraki / Mt. Cook.\n\nhttps://www.themoviedb
- .org/movie/1731654
-URL:https://www.themoviedb.org/movie/1731654
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:movie-1685479@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Chasing Sub 2
@@ -2503,8 +2791,39 @@ URL:https://www.themoviedb.org/movie/1685479
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movie-1801245@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:The Impossible Journey
+DESCRIPTION:Directed by Mike Douglas\n\nIn 2013 Danish adventurer\, Thor 
+ Pedersen\, left his loved ones behind and set off in an attempt to becom
+ e the first person to visit every country in the world without flying. H
+ e wanted adventure\, a title\, and to show that the world is a much bett
+ er place than is portrayed in the news. He got an experience that tested
+  every layer of him as a human being.\n\nhttps://www.themoviedb.org/movi
+ e/1801245
+URL:https://www.themoviedb.org/movie/1801245
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1815437@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:Touch Some Soil
+DESCRIPTION:Directed by Erika Lau\n\nIn the centre of a rapidly moving ci
+ ty\, an urban farmer teaches us what it means to slow down. Set within a
+  community farm\, the film explores how South Asian growing\, cultural m
+ emory\, and collective care create a space of belonging\, while also spe
+ aking to the deeper questions of food justice in the city.\n\nhttps://ww
+ w.themoviedb.org/movie/1815437
+URL:https://www.themoviedb.org/movie/1815437
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movie-1808111@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Small People\, Big Adventures - Currents of Curiosity
@@ -2518,8 +2837,20 @@ URL:https://www.themoviedb.org/movie/1808111
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movie-1806534@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:Alaska
+DESCRIPTION:Directed by Finlay Woods\n\nJoin us for glacier camping and s
+ kiing big lines in remote Alaska.\n\nhttps://www.themoviedb.org/movie/18
+ 06534
+URL:https://www.themoviedb.org/movie/1806534
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movie-1808139@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:The Dawn Wall By Your Side
@@ -2536,8 +2867,55 @@ URL:https://www.themoviedb.org/movie/1808139
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movie-1731654@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:Hunter's Moon
+DESCRIPTION:Directed by Guillaume Pierrel\n\nSki mountaineers Christina 
+ ‘Lusti’ Lustenberger and Guillaume ‘Gee’ Pierrel carve a first s
+ ki descent on New Zealand's Aoraki / Mt. Cook.\n\nhttps://www.themoviedb
+ .org/movie/1731654
+URL:https://www.themoviedb.org/movie/1731654
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1816156@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:We Belong
+DESCRIPTION:Directed by Milo Zanecchia\n\nFeaturing On para athlete Zach 
+ Friedley and 2x paralympian Dani Aravich\, this film tracks the rise of 
+ para-athletes in the mountains as trail running races update their polic
+ ies. The story focuses on Jahir\, an Ecuadorian runner born with one leg
+ \, as he targets the UTMB OCC race. Through his eyes and with insights f
+ rom UTMB race organizer\, we witness the evolution of trail running and 
+ the vital importance of representation on the course.\n\nhttps://www.the
+ moviedb.org/movie/1816156
+URL:https://www.themoviedb.org/movie/1816156
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1822817@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:Axes and Orchids
+DESCRIPTION:Directed by Ben Menashe\n\nIn a limestone quarry near Matlock
+ \, two worlds meet - the sharp clang of ice tools on rock\, and the deli
+ cate bloom of wild orchids clinging to the same walls. A beautiful outdo
+ or sport climbing\, dry tooling and caving venue run by climbers\, for c
+ limbers - isn't that the dream? ⁠When father and son team Nick and Sam
+  Lister discovered that Masson Lees Quarry above Matlock in Derbyshire w
+ as up for sale\, they decided to make that dream a reality.⁠\n\nhttps:
+ //www.themoviedb.org/movie/1822817
+URL:https://www.themoviedb.org/movie/1822817
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movie-1620941@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:All Rivers Spill Their Stories to the Sea
@@ -2557,7 +2935,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1496304@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Amazomania
@@ -2573,7 +2951,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1445251@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Voices from the Abyss
@@ -2587,8 +2965,35 @@ URL:https://www.themoviedb.org/movie/1445251
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movie-1812797@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Oly's Dean
+DESCRIPTION:Directed by Asher Koles\n\nSet along British Columbia’s rem
+ ote Dean River\, the film follows 9-year-old Oly Hickman as he moves thr
+ ough his family’s fishing lodge in the heart of steelhead country.\n\n
+ https://www.themoviedb.org/movie/1812797
+URL:https://www.themoviedb.org/movie/1812797
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1815326@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Surfing With a Penguin
+DESCRIPTION:Directed by Will Bendix\n\nFrom sharks to seals to whales and
+  everything in between\, Cape Town in South Africa is renowned for wildl
+ ife encounters in the water. But it’s rare for surfers to see a pengui
+ n\, let alone share a few waves with one – until this little guy came 
+ along.\n\nhttps://www.themoviedb.org/movie/1815326
+URL:https://www.themoviedb.org/movie/1815326
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movie-21880@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:E11
@@ -2603,37 +3008,20 @@ URL:https://www.themoviedb.org/movie/21880
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1815025@doc-radar
-DTSTAMP:20261116T142951Z
+UID:movie-1801862@doc-radar
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
-SUMMARY:Slowly Through the Red Mountains
-DESCRIPTION:Directed by Richard Smith\n\nWhat happens when we slow down a
- nd let the landscape set the pace? The film follows a six-day journey th
- rough the Cairngorms National Park. Two humans\, two dogs and one pony\,
-  travelling through ancient Caledonian pine forests\, across wild rivers
-  and beneath the vast mountains of the Scottish Highlands. Moving slowly
- \, carrying what they need and allowing the landscape and animals to dic
- tate the journey.\n\nhttps://www.themoviedb.org/movie/1815025
-URL:https://www.themoviedb.org/movie/1815025
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1805276@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
-SUMMARY:No Trees\, No Seas
-DESCRIPTION:Directed by James Stuart\n\nA people-led climate documentary 
- rooted in Cornwall\, where stories\, science and surfing come together t
- o reveal how restoring the connections between land\, sea and community 
- could change everything.\n\nhttps://www.themoviedb.org/movie/1805276
-URL:https://www.themoviedb.org/movie/1805276
+SUMMARY:Running High
+DESCRIPTION:Directed by Aaron Rolph\n\nDutch ultrarunner Noor van der Vee
+ n sets out to achieve a Fastest Known Time (FKT) on the Pyrenean Haute R
+ oute.\n\nhttps://www.themoviedb.org/movie/1801862
+URL:https://www.themoviedb.org/movie/1801862
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1808211@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Escape the Indoors: A 5pm-9am Cargo Bike Adventure
@@ -2646,48 +3034,8 @@ URL:https://www.themoviedb.org/movie/1808211
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1812793@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
-SUMMARY:Old Ladies Against Underwater Garbage
-DESCRIPTION:Directed by Liz McGregor\n\nFollow Susan Baur\, the 85-year-o
- ld leader\, and her crew of fearless women as they defy limits\, protect
-  the environment\, and rediscover wonder and joy through water and commu
- nity.\n\nhttps://www.themoviedb.org/movie/1812793
-URL:https://www.themoviedb.org/movie/1812793
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1815326@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
-SUMMARY:Surfing With a Penguin
-DESCRIPTION:Directed by Will Bendix\n\nFrom sharks to seals to whales and
-  everything in between\, Cape Town in South Africa is renowned for wildl
- ife encounters in the water. But it’s rare for surfers to see a pengui
- n\, let alone share a few waves with one – until this little guy came 
- along.\n\nhttps://www.themoviedb.org/movie/1815326
-URL:https://www.themoviedb.org/movie/1815326
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1811875@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
-SUMMARY:Kirsten Van Horne - Rising Tide
-DESCRIPTION:Directed by Andre Nutini\n\nFrom a shy\, small-town kid to co
- mpeting on the biggest stage in freeride mountain biking\, Kristen’s j
- ourney shows what can happen when you give yourself permission to try.\n
- \nhttps://www.themoviedb.org/movie/1811875
-URL:https://www.themoviedb.org/movie/1811875
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:movie-1815801@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Undercurrents
@@ -2703,8 +3051,78 @@ URL:https://www.themoviedb.org/movie/1815801
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movie-1703761@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Nio Ko Bokk (This Belongs to All of Us)
+DESCRIPTION:Directed by David Clancy\n\nPape and Seydi are two young men 
+ who find purpose and community in the ocean\, choosing a different path 
+ than the perilous journeys many peers take in search of opportunity abro
+ ad. Through their story\, the film explores how belonging at home can be
+  as powerful as the promise of elsewhere.\n\nhttps://www.themoviedb.org/
+ movie/1703761
+URL:https://www.themoviedb.org/movie/1703761
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1812793@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Old Ladies Against Underwater Garbage
+DESCRIPTION:Directed by Liz McGregor\n\nFollow Susan Baur\, the 85-year-o
+ ld leader\, and her crew of fearless women as they defy limits\, protect
+  the environment\, and rediscover wonder and joy through water and commu
+ nity.\n\nhttps://www.themoviedb.org/movie/1812793
+URL:https://www.themoviedb.org/movie/1812793
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1811875@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Kirsten Van Horne - Rising Tide
+DESCRIPTION:Directed by Andre Nutini\n\nFrom a shy\, small-town kid to co
+ mpeting on the biggest stage in freeride mountain biking\, Kristen’s j
+ ourney shows what can happen when you give yourself permission to try.\n
+ \nhttps://www.themoviedb.org/movie/1811875
+URL:https://www.themoviedb.org/movie/1811875
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1805276@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:No Trees\, No Seas
+DESCRIPTION:Directed by James Stuart\n\nA people-led climate documentary 
+ rooted in Cornwall\, where stories\, science and surfing come together t
+ o reveal how restoring the connections between land\, sea and community 
+ could change everything.\n\nhttps://www.themoviedb.org/movie/1805276
+URL:https://www.themoviedb.org/movie/1805276
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1815025@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Slowly Through the Red Mountains
+DESCRIPTION:Directed by Richard Smith\n\nWhat happens when we slow down a
+ nd let the landscape set the pace? The film follows a six-day journey th
+ rough the Cairngorms National Park. Two humans\, two dogs and one pony\,
+  travelling through ancient Caledonian pine forests\, across wild rivers
+  and beneath the vast mountains of the Scottish Highlands. Moving slowly
+ \, carrying what they need and allowing the landscape and animals to dic
+ tate the journey.\n\nhttps://www.themoviedb.org/movie/1815025
+URL:https://www.themoviedb.org/movie/1815025
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movie-1648271@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Tahira
@@ -2717,20 +3135,8 @@ URL:https://www.themoviedb.org/movie/1648271
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1801862@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
-SUMMARY:Running High
-DESCRIPTION:Directed by Aaron Rolph\n\nDutch ultrarunner Noor van der Vee
- n sets out to achieve a Fastest Known Time (FKT) on the Pyrenean Haute R
- oute.\n\nhttps://www.themoviedb.org/movie/1801862
-URL:https://www.themoviedb.org/movie/1801862
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:movie-1780136@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Surf. Eat. Repeat
@@ -2747,36 +3153,8 @@ URL:https://www.themoviedb.org/movie/1780136
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1812797@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
-SUMMARY:Oly's Dean
-DESCRIPTION:Directed by Asher Koles\n\nSet along British Columbia’s rem
- ote Dean River\, the film follows 9-year-old Oly Hickman as he moves thr
- ough his family’s fishing lodge in the heart of steelhead country.\n\n
- https://www.themoviedb.org/movie/1812797
-URL:https://www.themoviedb.org/movie/1812797
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:movie-1703761@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
-SUMMARY:NIO KO BOKK (This Belongs to All of Us)
-DESCRIPTION:Directed by David Clancy\n\nPape and Seydi are two young men 
- who find purpose and community in the ocean\, choosing a different path 
- than the perilous journeys many peers take in search of opportunity abro
- ad. Through their story\, the film explores how belonging at home can be
-  as powerful as the promise of elsewhere.\n\nhttps://www.themoviedb.org/
- movie/1703761
-URL:https://www.themoviedb.org/movie/1703761
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:movie-1802703@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Rob Lowe: The Outsider
@@ -2788,8 +3166,21 @@ URL:https://www.themoviedb.org/movie/1802703
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movie-1340449@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Wisdom of Happiness
+DESCRIPTION:Directed by Philip Delaquis\n\nA deeply intimate and highly c
+ inematic documentary featuring the Dalai Lama\, who\, at nearly ninety y
+ ear of age\, offers practical advice for navigating the 21st century's c
+ hallenges.\n\nhttps://www.themoviedb.org/movie/1340449
+URL:https://www.themoviedb.org/movie/1340449
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movie-1798327@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:SO ALIVE!
@@ -2800,8 +3191,21 @@ URL:https://www.themoviedb.org/movie/1798327
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movie-1628899@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:Concrete Land
+DESCRIPTION:Directed by Asmahan Bkerat\n\nAn intimate story of three gene
+ rations of a Palestinian Bedouin family in Jordan. Facing displacement\,
+  racism and internal conflict\, their love\, humour\, and resilience are
+  tested to the limit.\n\nhttps://www.themoviedb.org/movie/1628899
+URL:https://www.themoviedb.org/movie/1628899
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movie-1520514@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Who Is Still Alive
@@ -2813,8 +3217,19 @@ URL:https://www.themoviedb.org/movie/1520514
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movie-1833436@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Déradicaliser (ARTE)
+DESCRIPTION:Directed by Richard Berthollet\n\nFrom ARTE\n\nhttps://www.th
+ emoviedb.org/movie/1833436
+URL:https://www.themoviedb.org/movie/1833436
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movie-1754568@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Uncle Filmi
@@ -2827,7 +3242,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1567975@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:an open field
@@ -2839,7 +3254,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1732479@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:14th
@@ -2853,7 +3268,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1351951@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Maverick: The Epic Adventures of David Lean
@@ -2868,8 +3283,23 @@ URL:https://www.themoviedb.org/movie/1351951
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movie-1596312@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Jane Elliott Against the World (Submarine Entertainment)
+DESCRIPTION:Directed by Judd Ehrlich\n\nFrom Submarine Entertainment\n\nA
+  rural Iowa schoolteacher becomes a national voice against racism after 
+ leading a controversial 1968 lesson in discrimination with her all-white
+  third-grade class. Now nearly 90\, she refuses to hold back amid today
+ ’s fights about race\, history\, and power after a lifetime of speakin
+ g out.\n\nhttps://www.themoviedb.org/movie/1596312
+URL:https://www.themoviedb.org/movie/1596312
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movie-1809504@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Slava: Shooting with Music
@@ -2884,8 +3314,23 @@ URL:https://www.themoviedb.org/movie/1809504
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movie-1797207@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:The Bakers of Ferreruela
+DESCRIPTION:Directed by Eduardo Vicente Movilla\n\nA documentary filmed o
+ ver several years in the village of Ferreruela\, Spain\, following a fam
+ ily of Tunisian migrants who take over the local bakery. Through daily b
+ read-making routines\, the film reflects on migration\, labor\, traditio
+ n\, and the fragile continuity of rural life.\n\nhttps://www.themoviedb.
+ org/movie/1797207
+URL:https://www.themoviedb.org/movie/1797207
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movie-1797214@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:The Other Side of Paradise
@@ -2900,23 +3345,23 @@ URL:https://www.themoviedb.org/movie/1797214
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:movie-1797207@doc-radar
-DTSTAMP:20261116T142951Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:The Bakers of Ferreruela
-DESCRIPTION:Directed by Eduardo Vicente Movilla\n\nA documentary filmed o
- ver several years in the village of Ferreruela\, Spain\, following a fam
- ily of Tunisian migrants who take over the local bakery. Through daily b
- read-making routines\, the film reflects on migration\, labor\, traditio
- n\, and the fragile continuity of rural life.\n\nhttps://www.themoviedb.
- org/movie/1797207
-URL:https://www.themoviedb.org/movie/1797207
+UID:movie-1829144@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Chasing Impossible: The Full Story of Lost Ratones
+DESCRIPTION:They proved the doubters wrong. And they did it their way.  C
+ hasing Impossible: The Full Story of Los Ratones follows the rise of one
+  of League of Legends’ most unconventional teams\, from streams\, meme
+ s and friendship to the biggest stages in European League of Legends.  G
+ o behind the scenes with Los Ratones for the full story behind the impos
+ sible run.\n\nhttps://www.themoviedb.org/movie/1829144
+URL:https://www.themoviedb.org/movie/1829144
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1797201@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Up in the Air
@@ -2933,8 +3378,23 @@ URL:https://www.themoviedb.org/movie/1797201
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movie-857800@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Becoming Led Zeppelin (Netflix)
+DESCRIPTION:Directed by Bernard MacMahon\n\nFrom Netflix\n\nThe individua
+ l journeys of the four members of the band\, as they move through the mu
+ sic scene of the 1960s\, playing small clubs throughout Britain and perf
+ orming some of the biggest hits of the era\, until their meeting in the 
+ summer of 1968 for a rehearsal that changes their lives forever.\n\nhttp
+ s://www.themoviedb.org/movie/857800
+URL:https://www.themoviedb.org/movie/857800
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movie-1515139@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Back to the Beginning: Ozzy's Final Bow
@@ -2947,7 +3407,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1616135@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Tutu
@@ -2960,8 +3420,40 @@ URL:https://www.themoviedb.org/movie/1616135
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movie-1632613@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:The Siege of Paradise
+DESCRIPTION:Directed by Gar O'Rourke\n\nIn Cinque Terre on Italy’s nort
+ hern Riviera\, fewer than 3\,000 locals endure over four million tourist
+ s each summer.  Across one chaotic season\, six very different lives pla
+ y out in parallel\, revealing a sharply funny and surprisingly tender st
+ ory of paradise under pressure in the age of social media driven tourism
+ .\n\nhttps://www.themoviedb.org/movie/1632613
+URL:https://www.themoviedb.org/movie/1632613
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:movie-1832571@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Changing of the Guard (ESPN Films / 30 for 30)
+DESCRIPTION:Directed by Dawn Porter\n\nFrom ESPN Films / 30 for 30\n\nThe
+  South Carolina Gamecocks have been the most dominant women’s college 
+ basketball program in recent memory\, but before the 2016-17 season\, th
+ e Gamecocks had never cut down the net in April. The newest SEC Storied:
+  “Changing of the Guard” explores that season of firsts in which Sou
+ th Carolina and Mississippi State were the final two teams standing. The
+  film will debut on Monday\, Dec. 14 at 7 p.m. on SEC Network.\n\nhttps:
+ //www.themoviedb.org/movie/1832571
+URL:https://www.themoviedb.org/movie/1832571
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movie-1666864@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Rehearsals for a Revolution
@@ -2979,7 +3471,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1785124@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Each Day in a Moment: 2026
@@ -2991,7 +3483,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1462942@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Better Days
@@ -3004,7 +3496,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1096228@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Musk (HBO Documentary Films)
@@ -3017,7 +3509,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:movie-1747216@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Renoir & Love
@@ -3034,8 +3526,28 @@ URL:https://www.themoviedb.org/movie/1747216
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:movie-1815790@doc-radar
+DTSTAMP:20261123T170416Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Ultra Women
+DESCRIPTION:Directed by Lizzie Jenkins\n\nThe Spine Race is one of the wo
+ rld’s toughest ultra marathons: 268 miles along the backbone of Englan
+ d\, through some of the country’s wildest and most unforgiving terrain
+  in the depths of winter. Ultra Women isn't just a film about running. I
+ t asks a deeper question: why do we choose to push ourselves beyond what
+  seems possible? Following the stories of Anna\, Llinos\, Allie and Sal\
+ , we explore what drives four women to take on a challenge that takes th
+ em to their physical and emotional limits. Through exhaustion\, injury\,
+  doubt and moments of unexpected strength\, four very different journeys
+  reveal what it really takes to face the winter Spine race.\n\nhttps://w
+ ww.themoviedb.org/movie/1815790
+URL:https://www.themoviedb.org/movie/1815790
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:movie-1817526@doc-radar
-DTSTAMP:20261116T142951Z
+DTSTAMP:20261123T170416Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
 SUMMARY:Deserts of Vast Eternity
